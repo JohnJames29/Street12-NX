@@ -1,0 +1,777 @@
+{
+  "title": "FIFA Street (2012)",
+  "titleId": "4541097B",
+  "mediaId": "78AA9072",
+  "version": 3,
+  "baseVersion": 3,
+  "fingerprint": "SHA-256 of the concatenated SHA-256 digests of consecutive 4 MiB blocks",
+  "game": [
+    {
+      "path": "data/ant.cbac",
+      "size": 28934883,
+      "fingerprint": "d9b41ac89b644b4cbaa3bb73a11a8de0aae5bc0e382df9c2ce706c15543705e4"
+    },
+    {
+      "path": "data/common.cbac",
+      "size": 166609,
+      "fingerprint": "bd0c15daac566829f7ac6f361484a66b8949d5cfd3216b00d3d2a70543302744"
+    },
+    {
+      "path": "data/gameconfig/demo_challenge_1.gcf",
+      "size": 3688,
+      "fingerprint": "a5fc327ee44dca553168a38b6c6e7d873e11a8f35c5db8109211c0564016d6da"
+    },
+    {
+      "path": "data/gameconfig/demo_challenge_2.gcf",
+      "size": 3703,
+      "fingerprint": "1c0b0a41f5775433eafc5b9f983f889771e76c672aa42fe16be7e7c39ea12259"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_1.gcf",
+      "size": 3612,
+      "fingerprint": "d8a6a703b64726de38208789cb2433f6275c2b6cd6c5e9e8f1ded0d61ef7204a"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_2.gcf",
+      "size": 3688,
+      "fingerprint": "35b3f6c865fb24c68df70a0cc662757105315dfcdfb44ea0bacc24ffe7a85364"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_3.gcf",
+      "size": 3701,
+      "fingerprint": "b295702a9c96ebccc3671d08a27404293cdb0f0e0d5d9e30455ab5d358e9eb12"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_4.gcf",
+      "size": 3793,
+      "fingerprint": "c1b590c88709ac506544f823ea2438cc45cdfed2d2aead18094c9198280d048a"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_5.gcf",
+      "size": 3705,
+      "fingerprint": "088a08539791a559f3170647a4cedecea97f032920aa661bdb9922b3fc9dfcf9"
+    },
+    {
+      "path": "data/gameconfig/europe_challenge_6.gcf",
+      "size": 3701,
+      "fingerprint": "5c16987756d5c1913bb514e63ed19217d343981e8e245ba9a68b2dbfe66a4be5"
+    },
+    {
+      "path": "data/gameconfig/europe_tournament_1.gcf",
+      "size": 3702,
+      "fingerprint": "f5362cabcab21e3aec04ddeac86488fcf1e528c55d1aebb6fea4b3ca20346cf4"
+    },
+    {
+      "path": "data/gameconfig/europe_tournament_2.gcf",
+      "size": 3702,
+      "fingerprint": "303507779a465277fe21f768eb2e6c941d72d751186b10d833059a7e93f3c1df"
+    },
+    {
+      "path": "data/gameconfig/europe_tournament_3.gcf",
+      "size": 3703,
+      "fingerprint": "14fc679ca8af3765c5a60f0349555ed8d59dd4cb6b446408b13b67c92743117b"
+    },
+    {
+      "path": "data/gameconfig/europe_tournament_4.gcf",
+      "size": 3793,
+      "fingerprint": "a15e0e61afab35702f175f235ebb79e549502fc5717ec204952e98c9c705e8c6"
+    },
+    {
+      "path": "data/gameconfig/europe_tournament_final.gcf",
+      "size": 3706,
+      "fingerprint": "cf164d1eca379f8ff1626b6982d46678bbcc450ad2c64a512c25759d9ca00164"
+    },
+    {
+      "path": "data/gameconfig/files.gdl",
+      "size": 1149,
+      "fingerprint": "333f3a598db0633440e37a241fbbf47ed01f28a11bd76a493d546fdc69175ad4"
+    },
+    {
+      "path": "data/gameconfig/friendly_match.gcf",
+      "size": 3604,
+      "fingerprint": "747091af999be9480b5eef71c7ff8f3f443614f75fe25ab41f96b69a1a256bcf"
+    },
+    {
+      "path": "data/gameconfig/futsaldefault.gcf",
+      "size": 3458,
+      "fingerprint": "af71f57fcd4fde7e4bd90b75e4882fb6d22538a59c4c4e2edc43ce171363d895"
+    },
+    {
+      "path": "data/gameconfig/national_challenge_1.gcf",
+      "size": 3690,
+      "fingerprint": "e99430b31c630043fe0f8ae865874121360a634ee002b54563f54fb7a4d76de6"
+    },
+    {
+      "path": "data/gameconfig/national_challenge_2.gcf",
+      "size": 3707,
+      "fingerprint": "1af080ba2fab3b85d460a9b8701a86ef438c3a30f1559819a7dd3e3783a45201"
+    },
+    {
+      "path": "data/gameconfig/national_challenge_3.gcf",
+      "size": 3615,
+      "fingerprint": "c63585a361243e763fd01a6f0253d08a431f2358638782fa3b4d6b216817848e"
+    },
+    {
+      "path": "data/gameconfig/national_challenge_4.gcf",
+      "size": 3703,
+      "fingerprint": "f9c14ac32a76e2814e4063c8c49066406a0e102b6e65994d4119c96bb659148b"
+    },
+    {
+      "path": "data/gameconfig/national_challenge_5.gcf",
+      "size": 3795,
+      "fingerprint": "4ccfe251ff04daef90dbbc1f17664089805d5f57b1caaabd02c8374bb6ed4bdc"
+    },
+    {
+      "path": "data/gameconfig/national_tournament_1.gcf",
+      "size": 3704,
+      "fingerprint": "bcc034a020e87e70ff5e7372bebc917d83c05ab582ac21fa4a283cf20acab08e"
+    },
+    {
+      "path": "data/gameconfig/national_tournament_2.gcf",
+      "size": 3795,
+      "fingerprint": "6c34f9a7f1e9cb4d4dbb3ffd5d10718ef6cb5e441ba93b51b0878a71e134a6ed"
+    },
+    {
+      "path": "data/gameconfig/national_tournament_3.gcf",
+      "size": 3795,
+      "fingerprint": "c2d493008b5e4e5794bde38ab426cec5f868d0a6ed0c6dc9a400fd489e417012"
+    },
+    {
+      "path": "data/gameconfig/national_tournament_4.gcf",
+      "size": 3791,
+      "fingerprint": "f11528bc2ce63aaf2fede1680afaf4452ad0bbb7ed14a8283266559c063c98c9"
+    },
+    {
+      "path": "data/gameconfig/national_tournament_final.gcf",
+      "size": 3708,
+      "fingerprint": "d116e0675f04964e26601d83975b368dccf0d86539fdc1c454043cc064f39216"
+    },
+    {
+      "path": "data/gameconfig/playnow_5_a_side.gcf",
+      "size": 3597,
+      "fingerprint": "1c93fdb1596af3c9d8b72d131d8597ad3e92c7b012390e24ebef70ba29f39778"
+    },
+    {
+      "path": "data/gameconfig/playnow_6_a_side.gcf",
+      "size": 3514,
+      "fingerprint": "1e3dea691c3eca87549360a1aba3c01e3ac54734d38a96687b61289041642362"
+    },
+    {
+      "path": "data/gameconfig/playnow_custom_match.gcf",
+      "size": 3519,
+      "fingerprint": "c03ffb7ac8942369528f09f0d14ef0255847d3fe2ab16e0a94cb33e5db01196a"
+    },
+    {
+      "path": "data/gameconfig/playnow_futsal.gcf",
+      "size": 3416,
+      "fingerprint": "5d1bf8ec82aa2fb41a7753faa2d70b7eac32bfa5fb4f3309baf6445766cc2233"
+    },
+    {
+      "path": "data/gameconfig/playnow_last_man_standing.gcf",
+      "size": 3698,
+      "fingerprint": "d44d84dc1eff1f4e740e390c9adae20d4779028ddc652931ad84fab372144a18"
+    },
+    {
+      "path": "data/gameconfig/playnow_panna.gcf",
+      "size": 3603,
+      "fingerprint": "2356709e4f69624f65d141785882feeb1c2b85fb756979deb6eb5239ad7564d2"
+    },
+    {
+      "path": "data/gameconfig/regional_challenge_1.gcf",
+      "size": 3695,
+      "fingerprint": "dbeafaaff6dbb83edabd91271cddd41669f3da15e119912319c79910da3661e9"
+    },
+    {
+      "path": "data/gameconfig/regional_challenge_2.gcf",
+      "size": 3602,
+      "fingerprint": "a384e3b3b61b411d4854bb7aaf8139414965cf0110107e49599622010a1a1b30"
+    },
+    {
+      "path": "data/gameconfig/regional_challenge_3.gcf",
+      "size": 3269,
+      "fingerprint": "6d347bc3df6f51751cefe036ca67be01e81b7109afca95a60541bbddb7274f70"
+    },
+    {
+      "path": "data/gameconfig/regional_tournament.gcf",
+      "size": 3702,
+      "fingerprint": "e5b93b6032ef044f19e3cbacce0d7aa97600e6aee29f40a9091bba2c16d4d0f1"
+    },
+    {
+      "path": "data/gameconfig/streetdefault.gcf",
+      "size": 3447,
+      "fingerprint": "02e713dbf47a7934d4de7d251630130fef65c9163817ab45999004743f6e1a50"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_1.gcf",
+      "size": 3700,
+      "fingerprint": "04381c5150c8d5d08a6038b061f5a650ba44452efc887972add6d727ed47c908"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_2.gcf",
+      "size": 3792,
+      "fingerprint": "a6436e75577cb5c1cb0b9a25616b91793bf79b6b5d80df567aae24d534432ec0"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_3.gcf",
+      "size": 3704,
+      "fingerprint": "b0913769b6754f648f9002f6fec8eaa59ef6fd2bad38741743fd131eb4de64e6"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_4.gcf",
+      "size": 3700,
+      "fingerprint": "81d02ca207890ba07ee8e928b071cef81f07cc5a11dbad39c8eba0e382f838ad"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_5.gcf",
+      "size": 3700,
+      "fingerprint": "26f7b98df943b5177e7b25a4e0a24437427ce9c1ded94d52d8f2087f216f76ea"
+    },
+    {
+      "path": "data/gameconfig/world_challenge_6.gcf",
+      "size": 3700,
+      "fingerprint": "0d5e1d8284f104536cd3f522f61f1c838c1a253d301549ff599eabf96e143d28"
+    },
+    {
+      "path": "data/gameconfig/world_tournament_1.gcf",
+      "size": 3701,
+      "fingerprint": "c858cb59fab334df73419e1c7f510b784a79c41ce843b5178b073ae4dc0f05c8"
+    },
+    {
+      "path": "data/gameconfig/world_tournament_2.gcf",
+      "size": 3701,
+      "fingerprint": "1a2d11a9094c0f46e54c836d472e2babe8a6d1f4bee6fe8a24319bd81d0c7134"
+    },
+    {
+      "path": "data/gameconfig/world_tournament_3.gcf",
+      "size": 3792,
+      "fingerprint": "fba6564df30e5dc5bfc1616198ad4d6eb51305f82393a9a0dff3d01755163262"
+    },
+    {
+      "path": "data/gameconfig/world_tournament_4.gcf",
+      "size": 3701,
+      "fingerprint": "32590066266f6fb90053bf102aad8886528d6d1e716453bdc002a62a3080d08a"
+    },
+    {
+      "path": "data/gameconfig/world_tournament_final.gcf",
+      "size": 3796,
+      "fingerprint": "6a855191daa076933be3f7b93ee9ae4c1a6b0c33160e3998bbd960e0a02bbb6c"
+    },
+    {
+      "path": "data/launcher/DefaultScene.xur",
+      "size": 239,
+      "fingerprint": "294d6faabecf9cbd362f6743180d8f8852e4ed75f43390db523fd696514b0a92"
+    },
+    {
+      "path": "data/launcher/MemcardScene.xur",
+      "size": 572,
+      "fingerprint": "1e45b0324b7ae4c9256655458ec7d2c60b2a5cc885b109f6b639d68874d7b17c"
+    },
+    {
+      "path": "data/launcher/NetworkScene.xur",
+      "size": 558,
+      "fingerprint": "e1fb22ee5312af30eba3b252823f263334468f2906151c7779dc25155aca36cd"
+    },
+    {
+      "path": "data/launcher/ProlongedLoadingScene.xur",
+      "size": 566,
+      "fingerprint": "3ffd98e8d9fded4fe821bc452d1fdd575ec642ddde7a1cccc60649e560f774e4"
+    },
+    {
+      "path": "data/launcher/defaultfont.ttf",
+      "size": 6608540,
+      "fingerprint": "d3d8369d80418ea402a4924459904184d02a84234605b093f398ea1cea2f8eaa"
+    },
+    {
+      "path": "data/launcher/defaultscene_skin.xur",
+      "size": 58736,
+      "fingerprint": "3609735e942450bb0c763fe5708834162f919022eb1d36f31664ab0a14f458bb"
+    },
+    {
+      "path": "data/loc/locale.big",
+      "size": 5264336,
+      "fingerprint": "bb2008bbe9dd2fcf70b0e335ee2a9b8d641a52848cdf5165be04fbcabc54d982"
+    },
+    {
+      "path": "data/movies/Attract_video.vp6",
+      "size": 36444316,
+      "fingerprint": "d7a3d42fbae1a0916f5fb2f3fe635a01a32e962b1d65d7b6a13c8020de629e09"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Amsterdam_final.vp6",
+      "size": 9640088,
+      "fingerprint": "aad1e48a88707985c81457356accd5bac43ad92782db1a4c4e9b28fdbe891387"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Barcelona_final.vp6",
+      "size": 9589012,
+      "fingerprint": "0d47c95146cbb30ba10d995a38507f5b4460dd1271febb7b286a609c47c387d6"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Berlin_final.vp6",
+      "size": 9174284,
+      "fingerprint": "cfbf75cdcaf2206d9c71c7fda0ba97c0b51d21978e09b03b32c8e9bc5ec75e72"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Dubai_final.vp6",
+      "size": 9633360,
+      "fingerprint": "3e62db90964318661e47cadfc9c42306864f9ec828231e01977fadeaeb9b052b"
+    },
+    {
+      "path": "data/movies/FS_INTRO_London_final.vp6",
+      "size": 9637224,
+      "fingerprint": "930a717a688056a3db9f345fb10ea5e5a9073de430f881ab9be5c2a4ff5fc3d0"
+    },
+    {
+      "path": "data/movies/FS_INTRO_NewYork_final.vp6",
+      "size": 9621444,
+      "fingerprint": "c4acbd1988c50d9a8d0eb2333fad6593e7b5834fc4d04ca75cb93c5806da3d1b"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Paris_final.vp6",
+      "size": 9417892,
+      "fingerprint": "4b9b1c0e8c21e3a0eac3c1f1362db2d1da94c2c11770d868f8debd0f6cf8b967"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Rio_final.vp6",
+      "size": 9603840,
+      "fingerprint": "3bcb5732cb2d633dcfd6a546c08151e2743874a63d7e390bddd53d25b0580db0"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Tokyo_final.vp6",
+      "size": 9554736,
+      "fingerprint": "a7c5adf70b99796fc1848b197ab4dd0c7ed8df93e9ae7c9f4ddf5fd475254e3e"
+    },
+    {
+      "path": "data/movies/FS_INTRO_Venice_final.vp6",
+      "size": 9636332,
+      "fingerprint": "abea87cb5dbe3d5cf4d716ac49b49e139f1274badc4c1df21c8874dac3d0faa3"
+    },
+    {
+      "path": "data/movies/TUTORIAL_Juggle.vp6",
+      "size": 22912824,
+      "fingerprint": "bd89e1dd5a07d8fdb39e9986b871260f9b54eac8e079a5dec227710b4d5ecb48"
+    },
+    {
+      "path": "data/movies/TUTORIAL_PannaAirBeats.vp6",
+      "size": 47693388,
+      "fingerprint": "3aaff0b64f78884067fbca1eb99d468ca15cbe9b648983290af37b795d5cd620"
+    },
+    {
+      "path": "data/movies/TUTORIAL_SBC.vp6",
+      "size": 33941264,
+      "fingerprint": "1684e4ee96b3b5a79d63ee085279b405abc1662ed54a18b6a912deb6f27989d6"
+    },
+    {
+      "path": "data/movies/TUTORIAL_Tricks.vp6",
+      "size": 75271244,
+      "fingerprint": "d8fb41be0a37822bb939d18febd61d2e95b1d1cd2d2c4a26712e6f0384715ab9"
+    },
+    {
+      "path": "data/movies/WT_FinalTournament.vp6",
+      "size": 54241452,
+      "fingerprint": "a4136a6e0b493a934a8cfb6b414de85b3b5bf7927b3aa7e8985a5fc1bb3121e7"
+    },
+    {
+      "path": "data/movies/WT_Intro.vp6",
+      "size": 102370880,
+      "fingerprint": "99842743e40fb490bd1eab7715c96c10f390f751615bf96a854729d15583181f"
+    },
+    {
+      "path": "data/movies/bootflowintro_MARKER.vp6",
+      "size": 1799316,
+      "fingerprint": "9d7c6dd468276ba6a62a3907604a483434a005744bf8a095de4d91848b1c552b"
+    },
+    {
+      "path": "data/movies/bootflowoutro.vp6",
+      "size": 990056,
+      "fingerprint": "54c6de6ade2cb80da93e617767404758779755d10c82840a86965ad68aad0a10"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_large/crest.bh",
+      "size": 117116,
+      "fingerprint": "51ca2b42b2044a0995fb8914b6f575d4d03273d1cf64a13f6adcb31566fde697"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_large/crest.big",
+      "size": 79029023,
+      "fingerprint": "e5e5a83dbaee219c157c0f5ebf857899d8dea7bdadd5bf646aec3ca55fbf163b"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_medium/crest.bh",
+      "size": 117116,
+      "fingerprint": "fca5e63d7cc0272aff56006ab1c07449799073b720ab6d467ab1c0cb7fada425"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_medium/crest.big",
+      "size": 42759596,
+      "fingerprint": "ab2ada94cec8f18bb5f6f70ca1297aec3564d2b00faea9a9ec376053ca08cd71"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_small/crest.bh",
+      "size": 117176,
+      "fingerprint": "55c08fd0b730302b5214555a40ee1a316a21fc08ce68371be820ebdebb003e0c"
+    },
+    {
+      "path": "data/ui/imgAssets/crest/crest_small/crest.big",
+      "size": 12459043,
+      "fingerprint": "05895e24cb2cae3aaf71c03986b8d493ca54250f4de052ea7ed4935dfddeb362"
+    },
+    {
+      "path": "data/ui/imgAssets/heads/2dheads.bh",
+      "size": 30296,
+      "fingerprint": "f277707e5c62a239054cc075373801f2daba72af781c9c09ba81d6287de0d361"
+    },
+    {
+      "path": "data/ui/imgAssets/heads/2dheads.big",
+      "size": 11214872,
+      "fingerprint": "57b51587e3ff94815e74121945559da03ed6804998a913d9a019df493eafeadf"
+    },
+    {
+      "path": "data0.bh",
+      "size": 5356,
+      "fingerprint": "182f48b08aa1369a0347da06b6dc841fa77df1d0fd71441d8a4c0584b98e847b"
+    },
+    {
+      "path": "data0.big",
+      "size": 7165026,
+      "fingerprint": "4b4d9b44aa5ef0f5fabd62b3bf25e4c0e5f4c02f2aa0471f33e83c1db55fdb8f"
+    },
+    {
+      "path": "data1.bh",
+      "size": 384136,
+      "fingerprint": "c90e2cc968b63d9e04c016ae4975a68ab00615dca436e38fb98af774457f2cea"
+    },
+    {
+      "path": "data1.big",
+      "size": 543160050,
+      "fingerprint": "bfe09dbd556e3cd43e9962e1b67fe8be7611cbef33b70c88a9c322a962a0e314"
+    },
+    {
+      "path": "data2.bh",
+      "size": 1316,
+      "fingerprint": "99869e2021dde85f8102518ef633a33c0d9593e62d2205cea4731d28911b2387"
+    },
+    {
+      "path": "data2.big",
+      "size": 343111054,
+      "fingerprint": "765369117d18c9c194cd8222b61364e40843980021f93a94e172293af4cd15a7"
+    },
+    {
+      "path": "data3.bh",
+      "size": 314116,
+      "fingerprint": "2d79081db805f364d35507d08f7bcfc40040588bd4ce7871ceb004f76ef956e8"
+    },
+    {
+      "path": "data3.big",
+      "size": 1162629608,
+      "fingerprint": "dc24767956452f8252f648140dcde9f61a298cf7cd09d632c1c36199c41a35a2"
+    },
+    {
+      "path": "data4.bh",
+      "size": 36,
+      "fingerprint": "fcc6358f4866d0535ee829c1122b329941bfdf3db3943494904cf2886b3728dd"
+    },
+    {
+      "path": "data4.big",
+      "size": 6926959,
+      "fingerprint": "9717655e0b69ade55cb39a7209f11a66df1d59ed59e7af9151408e082a2483fa"
+    },
+    {
+      "path": "data5.bh",
+      "size": 36,
+      "fingerprint": "dc2ffe9729f21e92a9276f0072f084e5ab6ffc42d5185edacf7a03ddb4a77c05"
+    },
+    {
+      "path": "data5.big",
+      "size": 373141536,
+      "fingerprint": "8a6eabf6ce72ce6d8d5ca3325864550f24a4f4c4382c9f94195fc7713c0b88cd"
+    },
+    {
+      "path": "data6.bh",
+      "size": 516,
+      "fingerprint": "73fed738de26d5949b41a630889de35df4a461c556ec2361c1cbc88e14d3833b"
+    },
+    {
+      "path": "data6.big",
+      "size": 1169013768,
+      "fingerprint": "a20c2bdb2d6fcd20d64dd92ca1752741eb08a70f5b24cdebabc4efaf2b4bde8f"
+    },
+    {
+      "path": "data7.bh",
+      "size": 75676,
+      "fingerprint": "585ed82164691800b07e4e0f567eaa632b2e06f98e9c6cd773240ab50204ae97"
+    },
+    {
+      "path": "data7.big",
+      "size": 351991936,
+      "fingerprint": "c1397a49f51b0ed11ea166fa12bc40327171eed3468accd343abb0c31ea3d21b"
+    },
+    {
+      "path": "default.xex",
+      "size": 1777664,
+      "fingerprint": "3e65fea8ccf7e91ea883bb46ce246a3700eadd3e231e1f6d5329f36457e30fbf"
+    },
+    {
+      "path": "dlc/dlc_FootballCompEng/dlc/FootballCompEng/FootballCompEngzf.xex.dll",
+      "size": 692224,
+      "fingerprint": "f3a448774e45a4487343ffd5a8162a88b095d00929fac8a550a6990f82cf8d68"
+    },
+    {
+      "path": "fifadllzf.xex.dll",
+      "size": 27807744,
+      "fingerprint": "984ebbac8bc8463f96fb98e783601dfdaccf7ef2f33626058a72f0cecd448384"
+    },
+    {
+      "path": "nxeart",
+      "size": 1384448,
+      "fingerprint": "05b45550f746ce08b44dac4b4697b580189c82ae482412d5187768617f63b61f"
+    }
+  ],
+  "release": [
+    {
+      "path": "LICENSE",
+      "size": 35149,
+      "fingerprint": "22aac86afc58407162dd121184c0fd4bb9cb941260a624a3f320b93ed5678bdd"
+    },
+    {
+      "path": "PACKAGE_NOTES.txt",
+      "size": 1385,
+      "fingerprint": "49e6a7db098d734d42556ab6008598eeaf7fb17182af32ad66b24717571be138"
+    },
+    {
+      "path": "README.txt",
+      "size": 1537,
+      "fingerprint": "ed17b297566b88bb64d21d6653b696c940bc659b94f67e3ca6924679336a609b"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 9640,
+      "fingerprint": "69959995e17e29d383ac4a122264cb117dea8d6bf84341fa8074b4dcdf626c0d"
+    },
+    {
+      "path": "licenses/app/thirdparty/imgui/LICENSE.txt",
+      "size": 1104,
+      "fingerprint": "2f581865e5633f275aa1489e361fa4fd308bacfb31a28ea699150ccd8ac892cb"
+    },
+    {
+      "path": "licenses/app/thirdparty/plume/LICENSE",
+      "size": 1104,
+      "fingerprint": "9952f2040acc3e4baf2baa0a8c2bd59ef6628e010b99fb5c8b6df61e9a0d82d9"
+    },
+    {
+      "path": "licenses/app/thirdparty/uam/LICENSE",
+      "size": 2328,
+      "fingerprint": "55665b44b7f1b2c862224249708aabdcced541070deae27e279bdbb88aaa3b4b"
+    },
+    {
+      "path": "licenses/sdk/LICENSE",
+      "size": 1691,
+      "fingerprint": "5747d2d7b2474a4efd84a5c7dfeab5a2bcce086e6d569e52973f5265f7a4f319"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/FFmpeg/COPYING.GPLv2",
+      "size": 18431,
+      "fingerprint": "7ebc553502137066abb07749dd4bc796f7c4f8539d84719ae388029eb7a329a0"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/FFmpeg/COPYING.GPLv3",
+      "size": 35821,
+      "fingerprint": "0e7e92eb33cfea552f62cba37b9d554ab6bb3396d8d721332d565a71c02f98a3"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/FFmpeg/COPYING.LGPLv2.1",
+      "size": 27028,
+      "fingerprint": "f58d2443fe021a526dcceea3b25d364592909ed9f8eaf65477b8cee2f3961da8"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/FFmpeg/COPYING.LGPLv3",
+      "size": 7816,
+      "fingerprint": "056308d2b7d0e55830525995f11056eb57e832b906315ea944e052f21f4516a6"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/fmt/LICENSE",
+      "size": 1458,
+      "fingerprint": "74c3fe30c000c1fc9120eb91eb898cf1c9422e534c9af0bab18721d579759fc6"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/imgui/LICENSE.txt",
+      "size": 1083,
+      "fingerprint": "4b4a07504b6a01f65b8fd9a9010ecca087bd8b0958e5bff0ef4aad59d4a82c87"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/libmspack/libmspack/COPYING.LIB",
+      "size": 26934,
+      "fingerprint": "639e9da0cc13ed69262e09283bcb73541d71d141ca3290a8a4b7f56a6a02ed33"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/spdlog/LICENSE",
+      "size": 1348,
+      "fingerprint": "6ee69d122259ec2b3b7803102e0fb3f206c30f2674bebeb3738d1835f2fa29e5"
+    },
+    {
+      "path": "licenses/sdk/thirdparty/tracy/LICENSE",
+      "size": 1645,
+      "fingerprint": "c38b2cb784ab7942c62641ea591a9078831c7d92bcf26cc5a812454d3b75751d"
+    },
+    {
+      "path": "licenses/shaders/LICENSE.md",
+      "size": 1110,
+      "fingerprint": "3bb23861d344c83fecc31a3f37ed2e75cd614229c4fc6c326d9730882b874854"
+    },
+    {
+      "path": "licenses/switch-libzstd/COPYING",
+      "size": 18091,
+      "fingerprint": "f6aadb18368abf73bc8fb69154bc9b2b78c7ad5ac156d562d8e99e7b3acbcf2c"
+    },
+    {
+      "path": "licenses/switch-libzstd/LICENSE",
+      "size": 1549,
+      "fingerprint": "a03f126dd0f95406143ea8d5ff458f03d0f7869c69b23d9f1e35b86bcc099fe1"
+    },
+    {
+      "path": "licenses/switch-zlib/LICENSE",
+      "size": 1646,
+      "fingerprint": "ac13b751f153d390d73dc6d9fa90948c1c89bbb6dd1832503bceecaad0cf349e"
+    },
+    {
+      "path": "switch/street12-nx/deko3d_shaders.bin",
+      "size": 16692449,
+      "fingerprint": "77908bf50ce1fb3e18dbbc210646a493402a9c5d5e4bcb4aa07bb66f29608344"
+    },
+    {
+      "path": "switch/street12-nx/street12-nx.nro",
+      "size": 143240496,
+      "fingerprint": "d1ff2bfc0ca43f76ecc59bf15c5a9ae33fefb442608704c0538dec841d7dae44"
+    },
+    {
+      "path": "switch/street12-nx/street12-nx.toml",
+      "size": 1886,
+      "fingerprint": "ec0b035c539c67122e7c11371a3c8e120fdda304b14187574a22cb2aee86fd40"
+    },
+    {
+      "path": "switch/street12-nx/street12_locale_rules.txt",
+      "size": 4886,
+      "fingerprint": "4ffef67ebbaac79adc74c44441424b2c9a4a76afeef7112e807ec438566878da"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/02fa0c63a141e3a5.dds",
+      "size": 8320,
+      "fingerprint": "aa8addad71a944d5a21a5a6270a4d1019f095d422e9b39a1ce0f7ab99a99bef6"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/10a3893af0596a3d.dds",
+      "size": 8320,
+      "fingerprint": "0d269bc67d8c7af6d82e6ce410106133ee28c63173b650b34893186b576b4e84"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/307403f29ed4894f.dds",
+      "size": 2176,
+      "fingerprint": "9150888982c5304b79677d656149b4175e32b188e4c98f7264aaa4c627c92061"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/355704e622d390b1.dds",
+      "size": 8320,
+      "fingerprint": "67ec4fc819611610af114853c422d88b3379a7408b4a9b0984d562085474536c"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/3db348f5b8a6244b.dds",
+      "size": 8320,
+      "fingerprint": "d5416233fb56cad619960d6c3fe48b0b863a8875d98230d28c5f18a7d141ace6"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/475c92245ee8ea73.dds",
+      "size": 32896,
+      "fingerprint": "c3f54325ec5080705e798f4d7804f42411693bb29732eb14a0886b70c2b6f7e8"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/4f9b2aae61500021.dds",
+      "size": 2176,
+      "fingerprint": "c916f60139741b8ba11e1951c398230225f5aa31797f59be1d60bdcd249a843f"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/75d571da12181bda.dds",
+      "size": 8320,
+      "fingerprint": "f07562941486da284b351df5d3acd7fb3d94b1fb605edd3f72eda34cb59ed27b"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/8d924551ef889211.dds",
+      "size": 1152,
+      "fingerprint": "d53d60e97fbd49523f6b3fd0a4248f7d7ac317b9449d2ac04a842bed62a122a9"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/91c12ac7ab9c27f8.dds",
+      "size": 131200,
+      "fingerprint": "c8861c8015d77581e527013f82030a29dfd89e1ef785f683441128b87fd99112"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/9b5a2adcc85730ce.dds",
+      "size": 8320,
+      "fingerprint": "2989b53a5a0a213787e64d3ee5fae3d3d86e085811c1890a375fa774d860c24c"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/9d297de2f1e68c6e.dds",
+      "size": 8320,
+      "fingerprint": "b9be5ef33fbf55acbe5f239b513c3835766cf6e33c18ee8dc8297071ca4448c8"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/a7e028bcbe995742.dds",
+      "size": 1152,
+      "fingerprint": "99e5352cfeda49997fa23dd49b6f7dff33127cda267aee5cc5728e069fd70a27"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/ae74cf310b912ee8.dds",
+      "size": 8320,
+      "fingerprint": "6ff6d56dc67d0e1440efa45b1213548fda276368f28826ad48f187f456cce30b"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/afb24ee6dbe14d24.dds",
+      "size": 1152,
+      "fingerprint": "220db071a71aee52fe812febb99cef759fa097ebaccb1f550235c76d06dca9d4"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/b3d92a744139e054.dds",
+      "size": 1152,
+      "fingerprint": "eb84645b010747cf3ae258056a43ee9d68a6b65d52d0c2c0ef44137d25b0baea"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/c5c5aa5b2918104c.advanced.dds",
+      "size": 131200,
+      "fingerprint": "632495ac0d81b2aa982ea884743f67894a7fd811c46e341be070205d70491183"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/c5c5aa5b2918104c.dds",
+      "size": 131200,
+      "fingerprint": "9604e0c9a67ba94ba3b458248ce15c6948b5f63b857a37c2a6ebe725ea1203e4"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/c5c5aa5b2918104c.manual.dds",
+      "size": 131200,
+      "fingerprint": "72f1dc4db12d1ddc7496a38e22add6d37ba2c209c6fd722791e4668759aaafe5"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/da898c92e1f9df53.dds",
+      "size": 1152,
+      "fingerprint": "018010c759341ee7343272f5720c6eba3e9e6f2c73366e3f145ab547ca4c3b9a"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/dea8e29993e96098.dds",
+      "size": 2176,
+      "fingerprint": "3bdadbf0cf04513c2765e4debbc942e08d85931be359e01eaa1834c635ff91d5"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/e0e8f712575f0913.dds",
+      "size": 1152,
+      "fingerprint": "b6cc924293032796dbb1b865f665fc22f870f7d363eb5e17d19de9dde3166e2e"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/e203bfb4c6a04680.dds",
+      "size": 8320,
+      "fingerprint": "51aa1b88610480afeedb8a1e894f94d6b053d82c2a33acdce3534ecb10361aad"
+    },
+    {
+      "path": "switch/street12-nx/textures/replace/f0376435ba8682df.dds",
+      "size": 1152,
+      "fingerprint": "8bee6677a746bb8fc1465384eef4ee91b57b6f134ba5e82e9c563abc006d51cf"
+    }
+  ]
+}

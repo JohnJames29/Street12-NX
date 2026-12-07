@@ -1,0 +1,110 @@
+# street12-nx (UTF-8, as the game's text): the Xbox 360's names in FIFA Street's text (data/loc/locale.big, read from your own game files), as the
+# port shows them: street12_locale.cpp applies these to each language's strings at the first start and keeps the result
+# in its cache folder (your game files are never written). One rule a line: LANGUAGE <tab> FROM <tab> TO, in order, the
+# first ones first; * is every language. \s stands for a space or a no-break space, \_ for a no-break space.
+# A rule with = before FROM matches only a whole string, one with < only in a short string (40 characters or less: a
+# menu item or a title, where "Xbox LIVE" is "Online"; in a sentence it is "Nintendo Switch Online").
+*	=Xbox LIVE	ONLINE
+*	=Xbox LIVE 	ONLINE
+*	=XBOX LIVE	ONLINE
+*	Xbox LIVE GAMING	ONLINE GAMING
+eng_us	an Xbox\s360 Controller	a controller
+eng_us	A Xbox\s360 controller	A controller
+eng_us	Additional Xbox\s360 Controllers	Additional controllers
+eng_us	=Xbox 360 Controller %1d	Controller %1d
+eng_us	=Xbox 360 Controller 1	Controller 1
+eng_us	=Xbox 360 Controller 2	Controller 2
+eng_us	=Xbox 360 Controller 3	Controller 3
+eng_us	=Xbox 360 Controller 4	Controller 4
+eng_us	Xbox\s360 Controller %1d	Controller %1d
+eng_us	XBOX 360 Controller	CONTROLLER
+eng_us	XBOX 360 CONTROLLER	CONTROLLER
+eng_us	Xbox 360 CONTROLLER	CONTROLLER
+eng_us	=Xbox 360 Controller Settings	Controller Settings
+eng_us	=Xbox 360 Controller Configuration	Controller Configuration
+eng_us	Xbox\s360\sController	controller
+eng_us	Xbox 360 Hard Drive	System Memory
+eng_us	Xbox 360 Memory Unit	microSD Card
+eng_us	Xbox 360 storage device	storage device
+eng_us	Xbox 360 HEADSET	HEADSET
+eng_us	My Xbox 360 gamer picture	my user icon
+eng_us	an Xbox LIVE Gold Membership	a Nintendo Switch Online membership
+eng_us	Xbox 360 Achievement	Achievement
+eng_us	the Xbox Guide	the HOME Menu
+eng_us	the Xbox Dashboard	the HOME Menu
+eng_us	Xbox Guide	HOME Menu
+eng_us	Xbox Dashboard	HOME Menu
+eng_us	gamer profiles	users
+eng_us	gamer profile	user
+fre_fr	le Xbox Guide	le menu HOME
+fre_fr	l'Interface Xbox	le menu HOME
+fre_fr	l'interface Xbox	le menu HOME
+fre_fr	MANETTE XBOX 360	MANETTE
+fre_fr	Manette XBOX 360	Manette
+fre_fr	Manette Xbox 360	Manette
+fre_fr	manette Xbox\s360	manette
+ger_de	den Xbox Guide	das HOME-Menü
+ger_de	die Xbox Steuerung	das HOME-Menü
+ger_de	der Xbox Steuerung	dem HOME-Menü
+ger_de	i.d. Xbox Steuerung	im HOME-Menü
+ger_de	XBOX 360 CONTROLLER	CONTROLLER
+ger_de	Xbox\s360\sController	Controller
+ger_de	Xbox 360 Konsole	Nintendo Switch-Konsole
+ger_de	Xbox 360 Festplatte	Systemspeicher
+ita_it	guida Xbox	menu HOME
+ita_it	nella Xbox Dashboard	nel menu HOME
+ita_it	la Xbox Dashboard	il menu HOME
+ita_it	controller Xbox\s360	controller
+ita_it	CONTROLLER XBOX 360	CONTROLLER
+ita_it	Controller Xbox 360	Controller
+spa_es	Guía Xbox	menú HOME
+spa_es	Interfaz Xbox	menú HOME
+spa_es	MANDO XBOX 360	MANDO
+spa_es	Mando Xbox 360	Mando
+spa_es	mando Xbox\s360	mando
+# The buttons by name (2026-12-05): bumpers L / R, triggers ZL / ZR; a hint about the match's face buttons (the panna
+# block, Xbox X or A) names the Switch buttons in those places (Y or B), as the match maps them.
+eng_us	the X or A button	the Y or B button
+eng_us	Press the LB button	Press the L Button
+eng_us	left and right triggers	ZL and ZR Buttons
+eng_us	pull the right trigger	hold the ZR Button
+eng_us	right bumper	R Button
+eng_us	left bumper	L Button
+eng_us	left trigger	ZL Button
+eng_us	right trigger	ZR Button
+eng_us	right stick button	R Stick button
+fre_fr	la touche X ou sur la touche A	la touche Y ou sur la touche B
+fre_fr	Appuyez sur LB	Appuyez sur L
+fre_fr	gâchettes droite et gauche	touches ZR et ZL
+fre_fr	gâchette haute droite	touche R
+fre_fr	gâchette haute gauche	touche L
+fre_fr	gâchette droite	touche ZR
+fre_fr	gâchette gauche	touche ZL
+ger_de	die X-Taste oder A-Taste	die Y-Taste oder B-Taste
+ger_de	den rechten Bumper	die R-Taste
+ger_de	den linken Bumper	die L-Taste
+ger_de	gedrücktem linken Schalter	gedrückter ZL-Taste
+ger_de	den linken Schalter	die ZL-Taste
+ger_de	den rechten Schalter	die ZR-Taste
+ita_it	il pulsante X o A	il pulsante Y o B
+ita_it	Premi LB	Premi L
+ita_it	i grilletti sinistro e destro	i pulsanti ZL e ZR
+ita_it	pulsante dorsale destro	pulsante R
+ita_it	pulsante dorsale sinistro	pulsante L
+ita_it	il grilletto sinistro	il pulsante ZL
+ita_it	il grilletto destro	il pulsante ZR
+spa_es	el botón X o A	el botón Y o B
+spa_es	Presiona LB	Presiona L
+spa_es	el gatillo derecho y el gatillo izquierdo	los botones ZR y ZL
+spa_es	botón superior frontal derecho	botón R
+spa_es	botón superior frontal izquierdo	botón L
+spa_es	el gatillo izquierdo	el botón ZL
+spa_es	el gatillo derecho	el botón ZR
+*	<Xbox\sLIVE	Online
+*	<XBOX LIVE	ONLINE
+*	Xbox\sLIVE	Nintendo Switch Online
+*	XBOX LIVE	ONLINE
+*	Xbox\s360	Nintendo Switch
+*	XBOX 360	NINTENDO SWITCH
+*	Xbox	Nintendo Switch
+*	XBOX	NINTENDO SWITCH

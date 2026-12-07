@@ -1,0 +1,22 @@
+Street12-NX v0.91.0 Beta (JohnJames)
+===================================
+
+Target: 720p / 30 FPS.
+
+Recommended clocks (sys-clk):
+- CPU: 1581 MHz
+- GPU: Stock
+- RAM: Stock
+
+Smaller arenas may run well at 1428 MHz.
+Larger arenas benefit from 1581 MHz.
+
+Press PLUS + MINUS together to access Settings,
+Achievements and Player 1-4 Controls.
+
+Known issues:
+- Spectator graphical glitches in certain arenas.
+- Shadow rendering glitches in certain arenas.
+- Performance varies depending on the arena.
+
+Installation: see INSTALL.txt.

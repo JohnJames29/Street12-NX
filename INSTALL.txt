@@ -1,0 +1,28 @@
+Street12-NX v0.91.0 Beta | JohnJames
+
+Extract this ZIP to the SD root. The executable belongs at
+/switch/street12-nx/street12-nx.nro and the original Xbox 360 files at
+/switch/street12-nx/GameData/. Back up an existing NRO before merging.
+Keep existing profiles and saves. Open Street12-NX in the Homebrew Menu.
+
+Required disc: FIFA Street (2012), Xbox 360, Title ID 4541097B,
+Media ID 78AA9072, XEX version and base version 3. No title updates.
+This ZIP includes YOUR copy of the original game files. Keep it private.
+
+The normal configuration uses 720p and a 30 FPS presentation target.
+Recommended per-title sys-clk settings, in MHz:
+- Docked: CPU 1581 MHz, GPU stock, RAM stock.
+- Handheld: CPU 1581 MHz, GPU stock, RAM stock.
+Larger arenas run better at 1581 MHz, while smaller arenas are fine at 1428 MHz.
+Stock CPU can run slow in heavy arenas. Lower CPU boost settings may
+introduce audio crackles. These are recommendations, not required settings.
+Press PLUS + MINUS together in-game to open the settings & achievements overlay.
+
+Known issues (v0.91.0 Beta): Spectator and shadow graphical glitches remain in
+certain arenas, while other arenas render correctly.
+
+Street12-NX is an unofficial, free fan project. It is not affiliated
+with, authorized by or endorsed by Nintendo, Electronic Arts, EA
+SPORTS, FIFA, or the game's rights holders. Users must supply their
+own lawfully obtained original files. Original game content and
+trademarks belong to their respective owners.

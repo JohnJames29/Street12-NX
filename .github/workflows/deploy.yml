@@ -1,0 +1,41 @@
+name: Deploy Street12-NX Website
+
+on:
+  push:
+    branches: [gh-pages]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website
+        run: |
+          mkdir -p /tmp/street12-site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='_deploy' ./ /tmp/street12-site/
+          unzip -o _deploy/street12-nx-v091-nro.zip -d /tmp/street12-site/bundle/switch/street12-nx/
+          cd /tmp/street12-site
+          echo "fc2d7b83db04e4359914b55a078757d480972bff3310be54ab413508a71206c5  bundle/switch/street12-nx/street12-nx.nro" | sha256sum -c -
+          touch .nojekyll
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: /tmp/street12-site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4

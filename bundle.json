@@ -1,0 +1,240 @@
+{
+    "version":  "0.91.0",
+    "entries":  [
+                    {
+                        "path":  "LICENSE",
+                        "size":  35149,
+                        "fingerprint":  "22aac86afc58407162dd121184c0fd4bb9cb941260a624a3f320b93ed5678bdd"
+                    },
+                    {
+                        "path":  "licenses/app/thirdparty/imgui/LICENSE.txt",
+                        "size":  1104,
+                        "fingerprint":  "2f581865e5633f275aa1489e361fa4fd308bacfb31a28ea699150ccd8ac892cb"
+                    },
+                    {
+                        "path":  "licenses/app/thirdparty/plume/LICENSE",
+                        "size":  1104,
+                        "fingerprint":  "9952f2040acc3e4baf2baa0a8c2bd59ef6628e010b99fb5c8b6df61e9a0d82d9"
+                    },
+                    {
+                        "path":  "licenses/app/thirdparty/uam/LICENSE",
+                        "size":  2328,
+                        "fingerprint":  "55665b44b7f1b2c862224249708aabdcced541070deae27e279bdbb88aaa3b4b"
+                    },
+                    {
+                        "path":  "licenses/sdk/LICENSE",
+                        "size":  1691,
+                        "fingerprint":  "5747d2d7b2474a4efd84a5c7dfeab5a2bcce086e6d569e52973f5265f7a4f319"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/FFmpeg/COPYING.GPLv2",
+                        "size":  18431,
+                        "fingerprint":  "7ebc553502137066abb07749dd4bc796f7c4f8539d84719ae388029eb7a329a0"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/FFmpeg/COPYING.GPLv3",
+                        "size":  35821,
+                        "fingerprint":  "0e7e92eb33cfea552f62cba37b9d554ab6bb3396d8d721332d565a71c02f98a3"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/FFmpeg/COPYING.LGPLv2.1",
+                        "size":  27028,
+                        "fingerprint":  "f58d2443fe021a526dcceea3b25d364592909ed9f8eaf65477b8cee2f3961da8"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/FFmpeg/COPYING.LGPLv3",
+                        "size":  7816,
+                        "fingerprint":  "056308d2b7d0e55830525995f11056eb57e832b906315ea944e052f21f4516a6"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/fmt/LICENSE",
+                        "size":  1458,
+                        "fingerprint":  "74c3fe30c000c1fc9120eb91eb898cf1c9422e534c9af0bab18721d579759fc6"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/imgui/LICENSE.txt",
+                        "size":  1083,
+                        "fingerprint":  "4b4a07504b6a01f65b8fd9a9010ecca087bd8b0958e5bff0ef4aad59d4a82c87"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/libmspack/libmspack/COPYING.LIB",
+                        "size":  26934,
+                        "fingerprint":  "639e9da0cc13ed69262e09283bcb73541d71d141ca3290a8a4b7f56a6a02ed33"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/spdlog/LICENSE",
+                        "size":  1348,
+                        "fingerprint":  "6ee69d122259ec2b3b7803102e0fb3f206c30f2674bebeb3738d1835f2fa29e5"
+                    },
+                    {
+                        "path":  "licenses/sdk/thirdparty/tracy/LICENSE",
+                        "size":  1645,
+                        "fingerprint":  "c38b2cb784ab7942c62641ea591a9078831c7d92bcf26cc5a812454d3b75751d"
+                    },
+                    {
+                        "path":  "licenses/shaders/LICENSE.md",
+                        "size":  1110,
+                        "fingerprint":  "3bb23861d344c83fecc31a3f37ed2e75cd614229c4fc6c326d9730882b874854"
+                    },
+                    {
+                        "path":  "licenses/switch-libzstd/COPYING",
+                        "size":  18091,
+                        "fingerprint":  "f6aadb18368abf73bc8fb69154bc9b2b78c7ad5ac156d562d8e99e7b3acbcf2c"
+                    },
+                    {
+                        "path":  "licenses/switch-libzstd/LICENSE",
+                        "size":  1549,
+                        "fingerprint":  "a03f126dd0f95406143ea8d5ff458f03d0f7869c69b23d9f1e35b86bcc099fe1"
+                    },
+                    {
+                        "path":  "licenses/switch-zlib/LICENSE",
+                        "size":  1646,
+                        "fingerprint":  "ac13b751f153d390d73dc6d9fa90948c1c89bbb6dd1832503bceecaad0cf349e"
+                    },
+                    {
+                        "path":  "PACKAGE_NOTES.txt",
+                        "size":  524,
+                        "fingerprint":  "918c840fd3f9cee192a7a768d73c35d085982d1d984b7436f1bd37579cca8ef9"
+                    },
+                    {
+                        "path":  "switch/street12-nx/street12_locale_rules.txt",
+                        "size":  4886,
+                        "fingerprint":  "4ffef67ebbaac79adc74c44441424b2c9a4a76afeef7112e807ec438566878da"
+                    },
+                    {
+                        "path":  "switch/street12-nx/street12-nx.nro",
+                        "size":  143240496,
+                        "fingerprint":  "d1ff2bfc0ca43f76ecc59bf15c5a9ae33fefb442608704c0538dec841d7dae44"
+                    },
+                    {
+                        "path":  "switch/street12-nx/street12-nx.toml",
+                        "size":  2112,
+                        "fingerprint":  "3d1788611c3dbf8b6ce7fe74c8a6e293c47fc84ffb40ff5684a9a7e3a28ecd68"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/02fa0c63a141e3a5.dds",
+                        "size":  8320,
+                        "fingerprint":  "aa8addad71a944d5a21a5a6270a4d1019f095d422e9b39a1ce0f7ab99a99bef6"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/10a3893af0596a3d.dds",
+                        "size":  8320,
+                        "fingerprint":  "0d269bc67d8c7af6d82e6ce410106133ee28c63173b650b34893186b576b4e84"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/307403f29ed4894f.dds",
+                        "size":  2176,
+                        "fingerprint":  "9150888982c5304b79677d656149b4175e32b188e4c98f7264aaa4c627c92061"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/355704e622d390b1.dds",
+                        "size":  8320,
+                        "fingerprint":  "67ec4fc819611610af114853c422d88b3379a7408b4a9b0984d562085474536c"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/3db348f5b8a6244b.dds",
+                        "size":  8320,
+                        "fingerprint":  "d5416233fb56cad619960d6c3fe48b0b863a8875d98230d28c5f18a7d141ace6"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/475c92245ee8ea73.dds",
+                        "size":  32896,
+                        "fingerprint":  "c3f54325ec5080705e798f4d7804f42411693bb29732eb14a0886b70c2b6f7e8"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/4f9b2aae61500021.dds",
+                        "size":  2176,
+                        "fingerprint":  "c916f60139741b8ba11e1951c398230225f5aa31797f59be1d60bdcd249a843f"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/75d571da12181bda.dds",
+                        "size":  8320,
+                        "fingerprint":  "f07562941486da284b351df5d3acd7fb3d94b1fb605edd3f72eda34cb59ed27b"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/8d924551ef889211.dds",
+                        "size":  1152,
+                        "fingerprint":  "d53d60e97fbd49523f6b3fd0a4248f7d7ac317b9449d2ac04a842bed62a122a9"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/91c12ac7ab9c27f8.dds",
+                        "size":  131200,
+                        "fingerprint":  "c8861c8015d77581e527013f82030a29dfd89e1ef785f683441128b87fd99112"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/9b5a2adcc85730ce.dds",
+                        "size":  8320,
+                        "fingerprint":  "2989b53a5a0a213787e64d3ee5fae3d3d86e085811c1890a375fa774d860c24c"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/9d297de2f1e68c6e.dds",
+                        "size":  8320,
+                        "fingerprint":  "b9be5ef33fbf55acbe5f239b513c3835766cf6e33c18ee8dc8297071ca4448c8"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/a7e028bcbe995742.dds",
+                        "size":  1152,
+                        "fingerprint":  "99e5352cfeda49997fa23dd49b6f7dff33127cda267aee5cc5728e069fd70a27"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/ae74cf310b912ee8.dds",
+                        "size":  8320,
+                        "fingerprint":  "6ff6d56dc67d0e1440efa45b1213548fda276368f28826ad48f187f456cce30b"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/afb24ee6dbe14d24.dds",
+                        "size":  1152,
+                        "fingerprint":  "220db071a71aee52fe812febb99cef759fa097ebaccb1f550235c76d06dca9d4"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/b3d92a744139e054.dds",
+                        "size":  1152,
+                        "fingerprint":  "eb84645b010747cf3ae258056a43ee9d68a6b65d52d0c2c0ef44137d25b0baea"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/c5c5aa5b2918104c.advanced.dds",
+                        "size":  131200,
+                        "fingerprint":  "632495ac0d81b2aa982ea884743f67894a7fd811c46e341be070205d70491183"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/c5c5aa5b2918104c.dds",
+                        "size":  131200,
+                        "fingerprint":  "9604e0c9a67ba94ba3b458248ce15c6948b5f63b857a37c2a6ebe725ea1203e4"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/c5c5aa5b2918104c.manual.dds",
+                        "size":  131200,
+                        "fingerprint":  "72f1dc4db12d1ddc7496a38e22add6d37ba2c209c6fd722791e4668759aaafe5"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/da898c92e1f9df53.dds",
+                        "size":  1152,
+                        "fingerprint":  "018010c759341ee7343272f5720c6eba3e9e6f2c73366e3f145ab547ca4c3b9a"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/dea8e29993e96098.dds",
+                        "size":  2176,
+                        "fingerprint":  "3bdadbf0cf04513c2765e4debbc942e08d85931be359e01eaa1834c635ff91d5"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/e0e8f712575f0913.dds",
+                        "size":  1152,
+                        "fingerprint":  "b6cc924293032796dbb1b865f665fc22f870f7d363eb5e17d19de9dde3166e2e"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/e203bfb4c6a04680.dds",
+                        "size":  8320,
+                        "fingerprint":  "51aa1b88610480afeedb8a1e894f94d6b053d82c2a33acdce3534ecb10361aad"
+                    },
+                    {
+                        "path":  "switch/street12-nx/textures/replace/f0376435ba8682df.dds",
+                        "size":  1152,
+                        "fingerprint":  "8bee6677a746bb8fc1465384eef4ee91b57b6f134ba5e82e9c563abc006d51cf"
+                    },
+                    {
+                        "path":  "THIRD_PARTY_NOTICES.md",
+                        "size":  9640,
+                        "fingerprint":  "69959995e17e29d383ac4a122264cb117dea8d6bf84341fa8074b4dcdf626c0d"
+                    }
+                ]
+}
