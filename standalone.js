@@ -11,9 +11,6 @@ export async function prepareStandalone(game, manifest, entries, fetchFile, repo
     report(entry.path);
     const response = await fetchFile(entry.path);
     if (!response.ok) throw new Error(`Missing installer payload: ${entry.path}.`);
-    if (Number(response.headers.get('content-length')) !== entry.size) {
-      throw new Error(`Wrong length for installer payload: ${entry.path}.`);
-    }
     const file = await response.blob();
     if (file.size !== entry.size) throw new Error(`Truncated installer payload: ${entry.path}.`);
     payload.push({...entry,file});
