@@ -2,6 +2,7 @@ import { sha256 } from './shader-sources.js';
 import { blockSize, root } from './core.js';
 
 export async function generateShaderFiles(files, report) {
+  const requested = new URLSearchParams(location.search).get('workers');
   const worker=new Worker('./shader-worker.js',{type:'module'});
   let result;
   try {
@@ -10,9 +11,13 @@ export async function generateShaderFiles(files, report) {
       worker.onmessage=({data})=>{
         if(data.error)reject(Error(data.error));
         else if(data.complete)resolve(data);
-        else report(data.message);
+        else {
+          if (data.warning) console.warn(data.message);
+          report(data.message);
+        }
       };
-      worker.postMessage({files,buildCache:true,browserOnly:true});
+      worker.postMessage({files,buildCache:true,browserOnly:true,
+        workers:requested === null ? undefined : Number(requested)});
     });
   } finally { worker.terminate(); }
   return Promise.all([['deko3d_glsl.bin',result.output],['deko3d_shaders.bin',result.cache]]
