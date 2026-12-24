@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Street12-NX Installer</title>
+  <title>FIFA Street (2012) · Street12-NX Installer</title>
   <link rel="stylesheet" href="style.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <main>
     <header>
-      <p class="release">v0.91.0 Beta · JohnJames</p>
-      <h1>Street12-NX</h1>
-      <p>Build an SD-card installer for FIFA Street (2012) from files on your computer.</p>
+      <p class="release">v1.0.0 · JohnJames</p>
+      <h1>FIFA Street (2012)</h1>
+      <p>Build the Street12-NX SD-card installer from the game files on your computer. Use it for a new install or to update.</p>
     </header>
     <section aria-label="Installer">
       <label for="game">Original Xbox 360 game folder</label>
@@ -24,13 +24,25 @@
       <progress id="progress" hidden></progress>
       <p id="status" role="status" aria-live="polite">Choose your original game to begin.</p>
     </section>
-    <section aria-labelledby="clock-title">
-      <h2 id="clock-title">Recommended clocks</h2>
-      <p>720p / 30 FPS. Docked and handheld: CPU 1581 MHz, GPU and RAM at stock clocks. Larger arenas run better at 1581 MHz; smaller arenas run fine at 1428 MHz. On stock CPU clocks, busy arenas can run slow. Press + and − together in-game for the settings and achievements overlay.</p>
+    <section aria-labelledby="versions-title">
+      <h2 id="versions-title">Supported versions</h2>
+      <ul>
+        <li>Europe (En,Fr,De,Es,It)</li>
+        <li>USA, Europe (En,Fr,De,Es,It)</li>
+      </ul>
+      <p>Both have Title ID <code>4541097B</code>, Media ID <code>78AA9072</code> and the same <code>default.xex</code>, SHA-256 <code>f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1</code>.</p>
     </section>
-    <section aria-labelledby="known-issues-title">
-      <h2 id="known-issues-title">Beta known issues</h2>
-      <p>v0.91.0 is released as a Beta. Spectator and shadow graphical glitches remain in certain arenas, while other arenas render correctly.</p>
+    <section aria-labelledby="forwarder-title">
+      <h2 id="forwarder-title">Forwarder: 4 cores and 39-bit</h2>
+      <p>Start the game from a forwarder with <strong>4 CPU cores</strong> and a <strong>39-bit address space</strong>. In Sphaira, choose Install Forwarder and set CPU Cores to <strong>4 (Advanced)</strong> and Address Space to <strong>39-bit</strong>; its defaults are 3 cores and 36-bit. Any other forwarder that supports both options works too.</p>
+    </section>
+    <section aria-labelledby="performance-title">
+      <h2 id="performance-title">Performance</h2>
+      <p>60 FPS at stock clocks, 720p handheld and 1080p docked. No overclocking is needed. Press + and − together in-game for the settings and achievements overlay.</p>
+    </section>
+    <section aria-labelledby="update-title">
+      <h2 id="update-title">Updating</h2>
+      <p>Create a new ZIP here and extract it over your existing installation, replacing every file. Don't delete the old folder first: your saves are inside it.</p>
     </section>
     <footer>
       <p>Street12-NX is an unofficial, free fan project. It is not affiliated with, authorized by, or endorsed by Nintendo, EA, EA SPORTS, FIFA, or the game's rights holders. Supply your own lawfully obtained game files. All game content and trademarks belong to their respective owners.</p>

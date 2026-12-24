@@ -1,4 +1,4 @@
-# ⚽ Street12-NX
+# ⚽ FIFA Street (2012) · Street12-NX
 
 > **⚠️ Disclaimer:** Street12-NX is an unofficial fan-made Nintendo Switch port and is not affiliated with, authorized by, or endorsed by Electronic Arts or Nintendo. Users must provide their own lawfully obtained original game files.
 >
@@ -21,22 +21,13 @@ Street12-NX aims to bring the original FIFA Street experience to Nintendo Switch
 - Original game modes, players, arenas, music, and sound effects.
 - In-game settings and controller configuration.
 - Achievement system.
+- 60 FPS at stock clocks, 720p handheld and 1080p docked.
 - Optimized ARM64 recompilation and deko3d rendering.
 - Browser-based game installer.
 
 ## 🚀 Performance
 
-Street12-NX targets **30 FPS at 720p** on Nintendo Switch.
-
-### Recommended Clock Settings
-
-| Component | Recommended |
-|---|---|
-| CPU | 1581 MHz |
-| GPU | Stock |
-| RAM | Stock |
-
-Smaller arenas may run well at 1428 MHz, while larger arenas benefit from 1581 MHz.
+Street12-NX targets **60 FPS at stock clocks**: **720p handheld** and **1080p docked**. No CPU, GPU, or RAM overclock is needed.
 
 Performance has been tested on a Nintendo Switch OLED.
 
@@ -50,11 +41,18 @@ Performance has been tested on a Nintendo Switch OLED.
 |---|---|
 | Game | FIFA Street (2012) |
 | Platform | Xbox 360 |
-| Title ID | `4541097B` |
-| Media ID | `78AA9072` |
 | Version | `3` |
 | Base Version | `3` |
 | Title Update | None (TU0) |
+
+### Supported Versions
+
+| Region | Title ID | Media ID | `default.xex` SHA-256 |
+|---|---|---|---|
+| Europe (En,Fr,De,Es,It) | `4541097B` | `78AA9072` | `f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1` |
+| USA, Europe (En,Fr,De,Es,It) | `4541097B` | `78AA9072` | `f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1` |
+
+Both versions use the same `default.xex`, so the hash is the same. The installer checks your game files and accepts only this executable. To check yours in PowerShell, run `Get-FileHash default.xex` in the extracted game folder.
 
 ### Web Installer
 
@@ -62,30 +60,49 @@ Performance has been tested on a Nintendo Switch OLED.
 2. Select your original Xbox 360 ISO/XISO or extracted game folder.
 3. Follow the instructions to generate the installation ZIP.
 4. Extract the generated ZIP to the root of your Nintendo Switch microSD card.
-5. Launch Street12-NX through the Homebrew Menu.
+5. Create a forwarder with **4 CPU cores** and a **39-bit address space** (see below), and start the game from it.
 
 All game extraction and shader compilation are performed locally in your browser. Your game files are not uploaded to a server.
+
+### Forwarder: 4 Cores and 39-bit
+
+The game needs a forwarder with **4 CPU cores** and a **39-bit address space**. In [Sphaira](https://github.com/ITotalJustice/sphaira), select Street12-NX, choose **Install Forwarder**, and change these two options before installing:
+
+| Option | Set to | Sphaira's default |
+|---|---|---|
+| CPU Cores | **4 (Advanced)** | 3 |
+| Address Space | **39-bit** | 36-bit |
+
+Any other forwarder that supports both options works too. If you already have a forwarder, check both options or create it again.
 
 ## 🔄 Updating
 
 1. Back up your existing save files.
-2. Visit the **[Web Installer](https://johnjames29.github.io/Street12-NX/)**.
-3. Follow the installation instructions for the latest version.
-4. Preserve your existing save files when updating your installation.
+2. Create a new ZIP with the **[Web Installer](https://johnjames29.github.io/Street12-NX/)**.
+3. Extract it over your existing installation and replace every file, including the shader files and textures. Do not delete the old folder first: your saves are inside it.
+4. Check that your forwarder uses 4 CPU cores and a 39-bit address space.
+
+Updating replaces `street12-nx.toml`. If you changed settings in it, keep a copy.
+
+## 🔧 Troubleshooting
+
+By default, only warnings and errors are logged, to `/switch/street12-nx/logs/`. If you report a problem, attach that folder.
+
+For more detail, edit `/switch/street12-nx/street12-nx.toml`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `log_level` | `"warn"` | `"info"` gives a full log with a performance report every 10 seconds; `"off"` turns logging off |
+| `log_file_writer` | `true` | Writes the log from its own thread, so the game does not wait for the SD card |
+| `switch_profile_stacks` | `false` | `true` adds heavy CPU sampling. Only for performance reports |
+
+The two heavier settings can lower performance. Use them for one session, then set them back.
 
 ## 🛠️ Development Status
 
-**Current Version: v0.91.0 Beta**
+**Current Version: v1.0.0**
 
-Street12-NX is playable but remains under development.
-
-### Known Issues
-
-- Spectator graphical glitches in certain arenas.
-- Shadow rendering glitches in certain arenas.
-- Performance may vary depending on the arena.
-
-Further graphical improvements, optimizations, and bug fixes are planned for future releases.
+Street12-NX is a full release. If you find a problem, please open an [issue](https://github.com/JohnJames29/Street12-NX/issues).
 
 ## ❤️ Credits
 

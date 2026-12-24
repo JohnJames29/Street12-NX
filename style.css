@@ -14,5 +14,6 @@ button { border: 0; padding: .7rem 1.1rem; background: #f4ce36; color: #141414; 
 button:disabled { opacity: .45; cursor: default; }
 :focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 progress { width: 100%; margin: 1rem 0 0; accent-color: #f4ce36; }
+code { overflow-wrap: anywhere; }
 #status { overflow-wrap: anywhere; min-height: 1.6rem; }
 footer { margin-top: 2rem; color: #bbb; font-size: .9rem; }

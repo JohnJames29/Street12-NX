@@ -1,25 +1,37 @@
-Street12-NX v0.91.0 Beta | JohnJames
+FIFA Street (2012) | Street12-NX v1.0.0 | JohnJames
 
 Extract this ZIP to the SD root. The executable belongs at
 /switch/street12-nx/street12-nx.nro and the original Xbox 360 files at
 /switch/street12-nx/GameData/. Back up an existing NRO before merging.
-Keep existing profiles and saves. Open Street12-NX in the Homebrew Menu.
+Keep existing profiles and saves.
 
-Required disc: FIFA Street (2012), Xbox 360, Title ID 4541097B,
-Media ID 78AA9072, XEX version and base version 3. No title updates.
+Updating: merge over the old folder and replace every file, including
+the shader files and textures. Do not delete the old folder first: your
+saves are inside it.
+
+START THE GAME FROM A FORWARDER WITH 4 CPU CORES AND A 39-BIT ADDRESS SPACE.
+In Sphaira: select Street12-NX, choose Install Forwarder, then set
+- CPU Cores: 4 (Advanced)     (the default is 3)
+- Address Space: 39-bit       (the default is 36-bit)
+Any other forwarder that supports both options works too. If you already
+have a forwarder, check both settings or make it again.
+
+Required disc: FIFA Street (2012), Xbox 360, XEX version and base
+version 3. No title updates. Supported versions:
+- Europe (En,Fr,De,Es,It)
+- USA, Europe (En,Fr,De,Es,It)
+Both have Title ID 4541097B, Media ID 78AA9072 and the same default.xex,
+SHA-256:
+f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1
 This ZIP includes YOUR copy of the original game files. Keep it private.
 
-The normal configuration uses 720p and a 30 FPS presentation target.
-Recommended per-title sys-clk settings, in MHz:
-- Docked: CPU 1581 MHz, GPU stock, RAM stock.
-- Handheld: CPU 1581 MHz, GPU stock, RAM stock.
-Larger arenas run better at 1581 MHz, while smaller arenas are fine at 1428 MHz.
-Stock CPU can run slow in heavy arenas. Lower CPU boost settings may
-introduce audio crackles. These are recommendations, not required settings.
+The game targets 60 FPS at stock clocks: 720p handheld, 1080p docked.
+No overclocking is needed.
 Press PLUS + MINUS together in-game to open the settings & achievements overlay.
 
-Known issues (v0.91.0 Beta): Spectator and shadow graphical glitches remain in
-certain arenas, while other arenas render correctly.
+Problems? Warnings and errors are saved in /switch/street12-nx/logs/.
+For a fuller log, set log_level = "info" in street12-nx.toml for one
+session, then set it back to "warn". See the README for more.
 
 Street12-NX is an unofficial, free fan project. It is not affiliated
 with, authorized by or endorsed by Nintendo, Electronic Arts, EA

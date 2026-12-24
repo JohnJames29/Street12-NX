@@ -26,9 +26,9 @@ jobs:
         run: |
           mkdir -p /tmp/street12-site
           rsync -a --exclude='.git' --exclude='.github' --exclude='_deploy' ./ /tmp/street12-site/
-          unzip -o _deploy/street12-nx-v091-nro.zip -d /tmp/street12-site/bundle/switch/street12-nx/
+          unzip -o _deploy/street12-nx-v100-nro.zip -d /tmp/street12-site/bundle/switch/street12-nx/
           cd /tmp/street12-site
-          echo "fc2d7b83db04e4359914b55a078757d480972bff3310be54ab413508a71206c5  bundle/switch/street12-nx/street12-nx.nro" | sha256sum -c -
+          echo "3eb61710f4a4e187039dbb7303d3f54f8a46d95fa8d627f0813b3352afba0e14  bundle/switch/street12-nx/street12-nx.nro" | sha256sum -c -
           touch .nojekyll
 
       - name: Upload website

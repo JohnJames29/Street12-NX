@@ -6,7 +6,9 @@
 export const PY_FILES = ['deko3d_glsl.py', 'deko3d_glsl_opt.py', 'gpr32_shaders.txt', 'lightbranch_shaders.txt',
                          'nullps_shaders.txt', 'skinonce_shaders.txt', 'early_alpha.py', 'renut_early_alpha.py',
                          // 2026-11-18 (blur-nx-installer): deko3d_glsl_opt.py reads it from its own folder
-                         'noearly_keep.txt'];
+                         'noearly_keep.txt',
+                         // Street12-NX v1.0.0 (base port 538): per-shader exclusions and selects, read from the same folder
+                         'glsl_pass_exclude.txt', 'twinsel_shaders.txt'];
 
 // loadPyodide: from vendor/pyodide/pyodide.mjs; readFile(name) -> Promise<string> (the page: fetch; Node: fs).
 export async function loadPython(loadPyodide, indexURL, readFile) {

@@ -1,8 +1,8 @@
 import {sha256} from './shader-sources.js';
 
-export const releaseCacheTag = 'uam110-sw8-bnx6';
-const wasmHash = 'cbdf624ac4aa9b7a006275ea9065c532bcb4750eaeebc12999cb567b48834840';
-const keyCount = 15884;
+export const releaseCacheTag = 'uam110-sw8-bnx7';
+const wasmHash = 'f4fbd723337cc13f11cf01cf33e63546ada800ea6da6832d24aa79762bf1a27f';
+const keyCount = 8028;
 const encoder = new TextEncoder();
 
 export function validateDksh(bytes, stage) {

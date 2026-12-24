@@ -1,4 +1,4 @@
-# street12-nx_play.toml: the shipped settings, logs and diagnostics off (made by tools/make_street12_tomls.py)
+# street12-nx_play.toml: the shipped settings (made by tools/make_street12_tomls.py)
 # FIFA Street (2012) for the Switch (street12-nx): your options. Every other setting is built into the NRO
 # (app/street12_switch_defaults.toml). Delete this file and the game writes it again at the next start.
 # Settings of the earlier Street12-NX builds that this build does not know are ignored with a log line
@@ -7,14 +7,15 @@
 # Samples per pixel of edge smoothing (MSAA): 1 (off, the default), 2 or 4. More gives smoother edges and more GPU work.
 msaa_level = 1
 
-# Frame rate: "30" (the default: a steady 30 fps, every image shown for two refreshes; the game runs at full speed
-# at either rate) or "Off" (up to 60 fps: needs the CPU overclock for steady 60, see the readme).
-frame_cap = "30"
+# Frame rate: "60" (the default: steady 60 fps pacing at 1.00x gameplay speed), "30", or "Off".
+frame_cap = "60"
 
-# Docked picture: native 720p (the default: 60 fps in matches at stock clocks). For a sharper picture at a lower frame
-# rate (45-50 fps in matches docked, stock clocks), set both heights to 1080. Handheld always renders 720p.
-banjo_renut_render_height_docked = 720
-banjo_renut_display_height_docked = 720
+# Native resolution switching: 1280x720 handheld/tabletop and 1920x1080 docked (fixed native resolution, DRS off).
+banjo_renut_render_height_handheld = 720
+banjo_renut_render_height_docked = 1080
+banjo_renut_display_height_docked = 1080
+banjo_renut_dynamic_resolution_handheld = false
+banjo_renut_dynamic_resolution_docked = false
 # SMAA edge smoothing (docked): false (the default) or true (more GPU work a frame).
 banjo_renut_smaa = false
 
@@ -25,6 +26,13 @@ input_xbox_layout = true
 input_joycon_sideways = true
 # With it, a single Joy-Con's stick is turned for the sideways grip.
 input_joycon_sideways_stick = true
+
+# Log: "warn" (the default) writes only warnings and errors to logs/ next to the NRO, from a thread of its own.
+# "off" writes no log. To report a problem, use "info" for one session; add switch_profile_stacks = true only when asked
+# for a performance profile (it slows the game down), and set both back afterwards.
+log_level = "warn"
+log_file_writer = true
+switch_profile_stacks = false
 
 # Button mapping for each player: the Switch buttons that press each Xbox button. Empty = default.
 # Buttons: A B X Y L R ZL ZR PLUS MINUS LSTICK RSTICK UP DOWN LEFT RIGHT SL SR NONE. Example: a = "B, ZR"

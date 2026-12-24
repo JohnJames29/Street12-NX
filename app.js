@@ -28,7 +28,7 @@ install.addEventListener('click',async()=>{
   progress.hidden=true;
   try {
     const handle=await showSaveFilePicker({
-      suggestedName:'Street12-NX-v0.91.0-SD.zip',
+      suggestedName:'Street12-NX-v1.0.0-SD.zip',
       types:[{description:'SD-card ZIP',accept:{'application/zip':['.zip']}}],
     });
     status.textContent='Checking the original disc…';

@@ -1,22 +1,16 @@
-Street12-NX v0.91.0 Beta (JohnJames)
-===================================
+FIFA Street (2012) - Street12-NX v1.0.0 (JohnJames)
+===================================================
 
-Target: 720p / 30 FPS.
+Target: 60 FPS at stock clocks, 720p handheld / 1080p docked.
+No CPU, GPU or RAM overclock is needed.
 
-Recommended clocks (sys-clk):
-- CPU: 1581 MHz
-- GPU: Stock
-- RAM: Stock
-
-Smaller arenas may run well at 1428 MHz.
-Larger arenas benefit from 1581 MHz.
+Start the game from a forwarder with 4 CPU cores and a 39-bit
+address space (Sphaira: Install Forwarder, CPU Cores 4, Address
+Space 39-bit).
 
 Press PLUS + MINUS together to access Settings,
 Achievements and Player 1-4 Controls.
 
-Known issues:
-- Spectator graphical glitches in certain arenas.
-- Shadow rendering glitches in certain arenas.
-- Performance varies depending on the arena.
+Logging: warnings and errors only (logs/).
 
 Installation: see INSTALL.txt.
