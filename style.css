@@ -7,7 +7,12 @@ h2 { font-size: 1.1rem; }
 .release { color: #f4ce36; font-weight: 700; }
 section { margin-top: 2rem; border-top: 1px solid #535353; padding-top: 1.25rem; }
 label { display: block; font-weight: 700; }
-label + p { margin: .25rem 0 .65rem; color: #ccc; }
+#game-hint p { margin: .25rem 0 .65rem; color: #ccc; }
+fieldset { border: 0; margin: 0 0 1.35rem; padding: 0; }
+legend { padding: 0; font-weight: 700; }
+fieldset label { position: relative; margin-top: .5rem; padding-left: 1.75rem; cursor: pointer; }
+fieldset input { position: absolute; left: 0; top: .3rem; margin: 0; accent-color: #f4ce36; }
+fieldset span { display: block; color: #ccc; font-weight: 400; }
 input, button { font: inherit; }
 input { display: block; max-width: 100%; margin-bottom: 1.35rem; }
 button { border: 0; padding: .7rem 1.1rem; background: #f4ce36; color: #141414; font-weight: 700; cursor: pointer; }

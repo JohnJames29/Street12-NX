@@ -57,7 +57,7 @@ Both versions use the same `default.xex`, so the hash is the same. The installer
 ### Web Installer
 
 1. Open the **[Street12-NX Web Installer](https://johnjames29.github.io/Street12-NX/)** using Chrome or Edge on your PC.
-2. Select your original Xbox 360 ISO/XISO or extracted game folder.
+2. Choose **New installation** and select your original Xbox 360 ISO/XISO or extracted game folder.
 3. Follow the instructions to generate the installation ZIP.
 4. Extract the generated ZIP to the root of your Nintendo Switch microSD card.
 5. Create a forwarder with **4 CPU cores** and a **39-bit address space** (see below), and start the game from it.
@@ -78,8 +78,8 @@ Any other forwarder that supports both options works too. If you already have a 
 ## 🔄 Updating
 
 1. Back up your existing save files.
-2. Create a new ZIP with the **[Web Installer](https://johnjames29.github.io/Street12-NX/)**.
-3. Extract it over your existing installation and replace every file, including the shader files and textures. Do not delete the old folder first: your saves are inside it.
+2. Open the **[Web Installer](https://johnjames29.github.io/Street12-NX/)** and choose **Update**. Select the `switch/street12-nx/GameData` folder on your SD card, or your original game. The ZIP is about 170 MB and leaves the game data out.
+3. Extract it to the root of your SD card and replace every file, including the shader files and textures. Do not delete the old folder first: your game data and saves are inside it.
 4. Check that your forwarder uses 4 CPU cores and a 39-bit address space.
 
 Updating replaces `street12-nx.toml`. If you changed settings in it, keep a copy.

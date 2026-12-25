@@ -5,9 +5,10 @@ Extract this ZIP to the SD root. The executable belongs at
 /switch/street12-nx/GameData/. Back up an existing NRO before merging.
 Keep existing profiles and saves.
 
-Updating: merge over the old folder and replace every file, including
-the shader files and textures. Do not delete the old folder first: your
-saves are inside it.
+Updating: choose Update in the web installer. That ZIP has only the
+port's files, no GameData. Merge it over the old folder and replace
+every file, including the shader files and textures. Do not delete the
+old folder first: your game data and saves are inside it.
 
 START THE GAME FROM A FORWARDER WITH 4 CPU CORES AND A 39-BIT ADDRESS SPACE.
 In Sphaira: select Street12-NX, choose Install Forwarder, then set
@@ -23,7 +24,8 @@ version 3. No title updates. Supported versions:
 Both have Title ID 4541097B, Media ID 78AA9072 and the same default.xex,
 SHA-256:
 f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1
-This ZIP includes YOUR copy of the original game files. Keep it private.
+This ZIP includes files copied or made from YOUR copy of the game. Keep
+it private.
 
 The game targets 60 FPS at stock clocks: 720p handheld, 1080p docked.
 No overclocking is needed.

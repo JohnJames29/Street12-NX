@@ -15,8 +15,16 @@
       <p>Build the Street12-NX SD-card installer from the game files on your computer. Use it for a new install or to update.</p>
     </header>
     <section aria-label="Installer">
-      <label for="game">Original Xbox 360 game folder</label>
-      <p id="game-hint">Select the extracted disc folder containing <code>default.xex</code>. Use the original disc without a title update.</p>
+      <fieldset>
+        <legend>What do you want to do?</legend>
+        <label><input type="radio" name="mode" id="mode-install" value="install" checked> New installation <span>Everything, including the game data (about 4.5 GB)</span></label>
+        <label><input type="radio" name="mode" id="mode-update" value="update"> Update <span>Only the port's files (about 170 MB). Your game data and saves stay on the SD card</span></label>
+      </fieldset>
+      <label for="game" id="game-label">Original Xbox 360 game folder</label>
+      <div id="game-hint">
+        <p id="install-hint">Select the extracted disc folder containing <code>default.xex</code>. Use the original disc without a title update.</p>
+        <p id="update-hint" hidden>Select <code>switch/street12-nx/GameData</code> on your SD card, or your original game. It is only read to make the shaders.</p>
+      </div>
       <input id="game" aria-describedby="game-hint" type="file" webkitdirectory multiple>
       <label for="iso">Or choose an Xbox 360 disc image</label>
       <input id="iso" type="file" accept=".iso,.xiso">
@@ -42,7 +50,7 @@
     </section>
     <section aria-labelledby="update-title">
       <h2 id="update-title">Updating</h2>
-      <p>Create a new ZIP here and extract it over your existing installation, replacing every file. Don't delete the old folder first: your saves are inside it.</p>
+      <p>Choose <strong>Update</strong> above, then extract the ZIP to the SD root and replace every file. Don't delete the old folder first: your game data and saves are inside it. <code>street12-nx.toml</code> is replaced too, so keep a copy if you changed it.</p>
     </section>
     <footer>
       <p>Street12-NX is an unofficial, free fan project. It is not affiliated with, authorized by, or endorsed by Nintendo, EA, EA SPORTS, FIFA, or the game's rights holders. Supply your own lawfully obtained game files. All game content and trademarks belong to their respective owners.</p>
