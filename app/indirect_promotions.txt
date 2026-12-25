@@ -1,0 +1,2 @@
+# street12-nx: indirect call promotions of the main tree (default.xex, the launcher): none (the PC censuses promote no site
+# of it). fifadllzf.xex.dll's are in app/indirect_promotions.fifadllzf.txt (tools/post_codegen.py: a list per module).

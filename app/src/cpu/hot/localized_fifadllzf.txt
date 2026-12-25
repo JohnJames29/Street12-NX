@@ -1,0 +1,570 @@
+# street12-nx (2026-11-29): fifadllzf.xex.dll's machine copies (tools/localize_native.py --gen app/generated/fifadllzf --bulk), from the
+# console profile of a docked five-a-side match at stock clocks (console session 2, out/console/S2c; every function of the
+# DLL with at least 20 self samples, of 12,506 busy samples). A line is "<address> <what>"; the tool drops what it refuses.
+sub_82AA60E8 # 3.4% 426 samples
+sub_8326E0A0 # 3.3% 415 samples
+sub_8327DD30 # 2.8% 355 samples
+sub_8326C8C8 # 1.6% 205 samples
+sub_83272600 # 1.6% 195 samples
+sub_83273378 # 1.4% 176 samples
+sub_82738530 # 1.3% 163 samples
+sub_827274E8 # 1.3% 160 samples
+sub_826D2550 # 1.3% 159 samples
+sub_83490B28 # 0.9% 117 samples
+sub_82D67308 # 0.7% 88 samples
+sub_82957BD0 # 0.7% 88 samples
+sub_8326FAC0 # 0.6% 79 samples
+sub_833C4E08 # 0.6% 72 samples
+sub_82D67F48 # 0.5% 65 samples
+sub_833FEBA8 # 0.5% 61 samples
+sub_833CABF8 # 0.5% 58 samples
+sub_8326ED98 # 0.5% 58 samples
+sub_832C9CC0 # 0.5% 57 samples
+sub_82B3B738 # 0.5% 57 samples
+sub_82AA7170 # 0.4% 55 samples
+sub_832CD268 # 0.4% 55 samples
+sub_8297FA50 # 0.4% 53 samples
+sub_833B8490 # 0.4% 52 samples
+sub_82D67618 # 0.4% 48 samples
+sub_83272C30 # 0.4% 47 samples
+sub_82AA7EE0 # 0.4% 47 samples
+sub_82734220 # 0.4% 44 samples
+sub_8326C738 # 0.4% 44 samples
+sub_82D6C390 # 0.3% 43 samples
+sub_83265EA0 # 0.3% 43 samples
+sub_8328ED38 # 0.3% 43 samples
+sub_82D6AFF0 # 0.3% 40 samples
+sub_82724F68 # 0.3% 38 samples
+sub_82D6B428 # 0.3% 37 samples
+sub_82A65D08 # 0.3% 35 samples
+sub_833DC7A0 # 0.3% 34 samples
+sub_832CCF98 # 0.3% 34 samples
+sub_82D67208 # 0.3% 33 samples
+sub_82958650 # 0.2% 31 samples
+sub_833C97D8 # 0.2% 31 samples
+sub_8326BFA0 # 0.2% 29 samples
+sub_83223200 # 0.2% 29 samples
+sub_82B87FD0 # 0.2% 27 samples
+sub_8326C798 # 0.2% 27 samples
+sub_82D67798 # 0.2% 26 samples
+sub_82737D50 # 0.2% 25 samples
+sub_82D6AD70 # 0.2% 25 samples
+sub_83216E68 # 0.2% 25 samples
+sub_82D66FC0 # 0.2% 25 samples
+sub_82D6C080 # 0.2% 25 samples
+sub_82D89BC0 # 0.2% 25 samples
+sub_82B3C820 # 0.2% 24 samples
+sub_82708700 # 0.2% 23 samples
+sub_8328A880 # 0.2% 23 samples
+sub_8273BF10 # 0.2% 22 samples
+sub_832CAE18 # 0.2% 22 samples
+sub_832C8A80 # 0.2% 22 samples
+sub_82D68298 # 0.2% 22 samples
+sub_83450800 # 0.2% 21 samples
+sub_826D3628 # 0.2% 21 samples
+sub_832FD7C0 # 0.2% 21 samples
+sub_837457F0 # 0.2% 20 samples
+sub_833CA418 # 0.2% 20 samples
+sub_8344B3F0 # 0.2% 20 samples
+sub_82F73198 # op60 Stage 3C
+sub_83742C18 # op60 Stage 3C
+sub_82D64B60 # op60 Stage 3C
+sub_82ADE9F0 # op60 Stage 3C
+sub_833DA5E0 # op60 Stage 3C
+sub_832CBB80 # op60 Stage 3C
+sub_8326B750 # op60 Stage 3C
+sub_8326BCD0 # op60 Stage 3C
+sub_831F3A98 # op60 Stage 3C
+sub_83212640 # op60 Stage 3C
+sub_833FF988 # op60 Stage 3C
+sub_82695AB0 # op60 Stage 3C
+sub_82E77408 # op60 Stage 3C
+sub_826BBA58 # op60 Stage 3C
+sub_826BE8F8 # op60 Stage 3C
+sub_831FBC00 # op60 Stage 3C
+sub_82DD03D0 # op60 Stage 3C
+sub_826DEC30 # op60 Stage 3C
+sub_82D92F48 # op60 Stage 3C
+sub_833DB148 # op60 Stage 3C
+sub_832CB7B0 # op60 Stage 3C
+sub_827608B0 # op60 Stage 3C
+sub_832A3AE0 # op60 Stage 3C
+sub_8327CED8 # op60 Stage 3C
+sub_83270910 # op60 Stage 3C
+sub_82621E58 # op60 Stage 3C
+sub_833CB388 # op60 Stage 3C
+sub_8343A818 # op60 Stage 3C
+sub_8320F740 # op60 Stage 3C
+sub_837DB010 # op60 Stage 3C
+sub_83372460 # op60 Stage 3C
+sub_82D69CD8 # op60 Stage 3C
+sub_83737128 # op60 Stage 3C
+sub_832154D0 # op60 Stage 3C
+sub_83210DA8 # op60 Stage 3C
+sub_826BC800 # op60 Stage 3C
+sub_837D19B0 # op60 Stage 3C
+sub_83736E00 # op60 Stage 3C
+# street12-nx (OLED f383e8e7): EA VP6 MoviePlayer2 decoder hot functions (69.3% of Job Manager in WT_Intro.vp6)
+sub_833A1C90 # VP6 52.0% of JM during WT_Intro.vp6
+sub_833A0D28 # VP6 7.5% of JM during WT_Intro.vp6
+sub_833A0DE0 # VP6 3.0% of JM during WT_Intro.vp6
+sub_8339F440 # VP6 2.6% of JM during WT_Intro.vp6
+sub_833A4BC8 # VP6 2.1% of JM during WT_Intro.vp6 (macroblock caller)
+sub_8339FB80 # VP6 2.1% of JM during WT_Intro.vp6
+sub_8339DB00 # VP6 callee of sub_833A1C90
+sub_833A0920 # VP6 callee of sub_833A1C90
+# street12-nx (OLED f383e8e7): top 25 unlocalized Match 1-3 hotspots (5 RenderThread + 20 Main XThread/JM)
+sub_83748CB0 # OLED M1-3 115 samples
+sub_8359F6C8 # OLED M1-3 84 samples
+sub_8340FC80 # OLED M1-3 82 samples
+sub_8326F9B8 # OLED M1-3 78 samples
+sub_82B38730 # OLED M1-3 74 samples (RenderThread)
+sub_832ADF60 # OLED M1-3 74 samples
+sub_82B69120 # OLED M1-3 72 samples (RenderThread)
+sub_837D7408 # OLED M1-3 70 samples
+sub_826AF3D8 # OLED M1-3 66 samples (RenderThread)
+sub_832180D8 # OLED M1-3 66 samples
+sub_8326B1E8 # OLED M1-3 63 samples
+sub_83280520 # OLED M1-3 63 samples
+sub_82B3B610 # OLED M1-3 63 samples
+sub_83299C38 # OLED M1-3 62 samples
+sub_832CA8B8 # OLED M1-3 58 samples (RenderThread)
+sub_83363A00 # OLED M1-3 57 samples (RenderThread)
+sub_8321D3F0 # OLED M1-3 56 samples
+sub_8265A0E8 # OLED M1-3 56 samples
+sub_8321CDE8 # OLED M1-3 56 samples
+sub_832A0498 # OLED M1-3 56 samples
+sub_83275430 # OLED M1-3 55 samples
+sub_83269BA0 # OLED M1-3 55 samples
+sub_8328B138 # OLED M1-3 54 samples
+sub_833B79A0 # OLED M1-3 52 samples
+sub_832A3080 # OLED M1-3 52 samples
+# street12-nx (OLED edcc87fd, 2026-12-24): every other function with 0.05 % of a core or more in the big arena matches
+# (windows 18 to 42 of that console profile), under 40 instructions only from 50 samples: 427 functions, 54 % of a core.
+sub_82B6BB48 # OLED big arena 28 samples, 182 instructions
+sub_82B8A428 # OLED big arena 22 samples, 136 instructions
+sub_82B6D610 # OLED big arena 21 samples, 222 instructions
+sub_82A54CC0 # OLED big arena 20 samples, 208 instructions
+sub_8382B338 # OLED big arena 20 samples, 72 instructions
+sub_83284D20 # OLED big arena 19 samples, 50 instructions
+sub_82A63E00 # OLED big arena 19 samples, 58 instructions
+sub_82B6AC10 # OLED big arena 19 samples, 624 instructions
+sub_8326A738 # OLED big arena 18 samples, 684 instructions
+sub_82A63EE8 # OLED big arena 19 samples, 42 instructions
+sub_833FDBD0 # OLED big arena 24 samples, 380 instructions
+sub_83735DC0 # OLED big arena 22 samples, 142 instructions
+sub_82A65A58 # OLED big arena 17 samples, 60 instructions
+sub_82B3D2D0 # OLED big arena 20 samples, 274 instructions
+sub_832FBD08 # OLED big arena 16 samples, 366 instructions
+sub_8340D158 # OLED big arena 23 samples, 280 instructions
+sub_8313AF58 # OLED big arena 17 samples, 556 instructions
+sub_832CBCF8 # OLED big arena 15 samples, 44 instructions
+sub_8326D588 # OLED big arena 14 samples, 90 instructions
+sub_8341BF18 # OLED big arena 15 samples, 58 instructions
+sub_834100C0 # OLED big arena 19 samples, 324 instructions
+sub_82A65B48 # OLED big arena 14 samples, 112 instructions
+sub_831FD6A0 # OLED big arena 15 samples, 42 instructions
+sub_83420E08 # OLED big arena 21 samples, 420 instructions
+sub_82B32918 # OLED big arena 14 samples, 66 instructions
+sub_8264F468 # OLED big arena 13 samples, 40 instructions
+sub_8344C3C8 # OLED big arena 17 samples, 584 instructions
+sub_8343AFD8 # OLED big arena 15 samples, 256 instructions
+sub_8382AEB0 # OLED big arena 13 samples, 58 instructions
+sub_82D6A930 # OLED big arena 14 samples, 76 instructions
+sub_826798A0 # OLED big arena 19 samples, 248 instructions
+sub_8373A1C8 # OLED big arena 14 samples, 374 instructions
+sub_82B3FFE8 # OLED big arena 12 samples, 364 instructions
+sub_830D55C8 # OLED big arena 13 samples, 288 instructions
+sub_826BEBC0 # OLED big arena 18 samples, 116 instructions
+sub_82B2D2E8 # OLED big arena 12 samples, 176 instructions
+sub_83239310 # OLED big arena 20 samples, 674 instructions
+sub_8382A9A8 # OLED big arena 11 samples, 322 instructions
+sub_83857FA8 # OLED big arena 12 samples, 200 instructions
+sub_8359B658 # OLED big arena 8 samples, 66 instructions
+sub_826BE300 # OLED big arena 16 samples, 184 instructions
+sub_831F2C60 # OLED big arena 11 samples, 116 instructions
+sub_83236CA8 # OLED big arena 19 samples, 480 instructions
+sub_82AD7120 # OLED big arena 12 samples, 42 instructions
+sub_82D6C690 # OLED big arena 18 samples, 118 instructions
+sub_82E6EC18 # OLED big arena 11 samples, 612 instructions
+sub_8264AAA0 # OLED big arena 10 samples, 40 instructions
+sub_8266F948 # OLED big arena 10 samples, 72 instructions
+sub_8264AB40 # OLED big arena 10 samples, 96 instructions
+sub_82B4E370 # OLED big arena 10 samples, 276 instructions
+sub_834343E0 # OLED big arena 11 samples, 90 instructions
+sub_826C4BF8 # OLED big arena 11 samples, 102 instructions
+sub_82A52D58 # OLED big arena 10 samples, 48 instructions
+sub_8264D178 # OLED big arena 10 samples, 52 instructions
+sub_8382A668 # OLED big arena 10 samples, 208 instructions
+sub_8265F888 # OLED big arena 14 samples, 298 instructions
+sub_83400B30 # OLED big arena 10 samples, 64 instructions
+sub_832A37D0 # OLED big arena 9 samples, 124 instructions
+sub_8321D4C8 # OLED big arena 16 samples, 462 instructions
+sub_82B88070 # OLED big arena 9 samples, 90 instructions
+sub_835DB350 # OLED big arena 9 samples, 86 instructions
+sub_833CC998 # OLED big arena 14 samples, 46 instructions
+sub_82B3B0F0 # OLED big arena 9 samples, 62 instructions
+sub_837637D0 # OLED big arena 9 samples, 328 instructions
+sub_82B6B5D0 # OLED big arena 9 samples, 294 instructions
+sub_83269438 # OLED big arena 8 samples, 134 instructions
+sub_82DA9D38 # OLED big arena 9 samples, 230 instructions
+sub_833D2C40 # OLED big arena 9 samples, 102 instructions
+sub_83407220 # OLED big arena 9 samples, 86 instructions
+sub_832746D0 # OLED big arena 8 samples, 158 instructions
+sub_83736EC8 # OLED big arena 11 samples, 44 instructions
+sub_82A9F478 # OLED big arena 8 samples, 150 instructions
+sub_82A65950 # OLED big arena 8 samples, 66 instructions
+sub_82B2B7A0 # OLED big arena 8 samples, 198 instructions
+sub_82B6CE10 # OLED big arena 8 samples, 56 instructions
+sub_82B3ECA0 # OLED big arena 8 samples, 178 instructions
+sub_8264E080 # OLED big arena 8 samples, 66 instructions
+sub_83760D28 # OLED big arena 9 samples, 172 instructions
+sub_82650B98 # OLED big arena 8 samples, 80 instructions
+sub_83318858 # OLED big arena 8 samples, 324 instructions
+sub_82D786C0 # OLED big arena 13 samples, 158 instructions
+sub_8322B548 # OLED big arena 11 samples, 74 instructions
+sub_82E4FE38 # OLED big arena 9 samples, 124 instructions
+sub_8315FB80 # OLED big arena 13 samples, 616 instructions
+sub_8343EF40 # OLED big arena 9 samples, 70 instructions
+sub_82A20810 # OLED big arena 8 samples, 142 instructions
+sub_832856D8 # OLED big arena 7 samples, 112 instructions
+sub_826C2398 # OLED big arena 8 samples, 52 instructions
+sub_83422C88 # OLED big arena 9 samples, 94 instructions
+sub_83279A08 # OLED big arena 7 samples, 58 instructions
+sub_83162608 # OLED big arena 13 samples, 430 instructions
+sub_8265D378 # OLED big arena 12 samples, 154 instructions
+sub_82D6B628 # OLED big arena 13 samples, 276 instructions
+sub_8326A160 # OLED big arena 7 samples, 120 instructions
+sub_8329A228 # OLED big arena 7 samples, 310 instructions
+sub_83423A30 # OLED big arena 10 samples, 152 instructions
+sub_83222DE0 # OLED big arena 12 samples, 264 instructions
+sub_833B8CE0 # OLED big arena 9 samples, 54 instructions
+sub_82657B18 # OLED big arena 12 samples, 108 instructions
+sub_8375FA28 # OLED big arena 9 samples, 312 instructions
+sub_826BAEA8 # OLED big arena 8 samples, 54 instructions
+sub_83757078 # OLED big arena 7 samples, 46 instructions
+sub_83224E70 # OLED big arena 10 samples, 116 instructions
+sub_82D9EFE0 # OLED big arena 12 samples, 62 instructions
+sub_83221530 # OLED big arena 12 samples, 122 instructions
+sub_82742368 # OLED big arena 9 samples, 716 instructions
+sub_82D97680 # OLED big arena 7 samples, 70 instructions
+sub_82E32630 # OLED big arena 7 samples, 284 instructions
+sub_82F9E128 # OLED big arena 7 samples, 60 instructions
+sub_83771998 # OLED big arena 7 samples, 480 instructions
+sub_826C9608 # OLED big arena 7 samples, 146 instructions
+sub_833CB3E0 # OLED big arena 7 samples, 60 instructions
+sub_832770A0 # OLED big arena 6 samples, 60 instructions
+sub_82738F80 # OLED big arena 7 samples, 48 instructions
+sub_833B7668 # OLED big arena 8 samples, 128 instructions
+sub_8265A6A0 # OLED big arena 10 samples, 94 instructions
+sub_83224D68 # OLED big arena 9 samples, 66 instructions
+sub_83288158 # OLED big arena 6 samples, 132 instructions
+sub_832239C8 # OLED big arena 11 samples, 230 instructions
+sub_82E51B10 # OLED big arena 7 samples, 64 instructions
+sub_8264E3A8 # OLED big arena 6 samples, 44 instructions
+sub_82AFBEB8 # OLED big arena 6 samples, 246 instructions
+sub_83319578 # OLED big arena 6 samples, 202 instructions
+sub_83317778 # OLED big arena 6 samples, 130 instructions
+sub_831532E8 # OLED big arena 6 samples, 546 instructions
+sub_82D7D358 # OLED big arena 6 samples, 112 instructions
+sub_832C8C08 # OLED big arena 6 samples, 136 instructions
+sub_8328AC98 # OLED big arena 8 samples, 50 instructions
+sub_8382B4F0 # OLED big arena 6 samples, 298 instructions
+sub_83735480 # OLED big arena 8 samples, 184 instructions
+sub_8321E040 # OLED big arena 10 samples, 76 instructions
+sub_8373CB68 # OLED big arena 7 samples, 168 instructions
+sub_826D1FD0 # OLED big arena 7 samples, 100 instructions
+sub_82B337C8 # OLED big arena 6 samples, 420 instructions
+sub_837E8B00 # OLED big arena 10 samples, 642 instructions
+sub_82D90420 # OLED big arena 9 samples, 82 instructions
+sub_82D68570 # OLED big arena 10 samples, 152 instructions
+sub_8321BC48 # OLED big arena 8 samples, 70 instructions
+sub_83406E90 # OLED big arena 6 samples, 52 instructions
+sub_833E86B8 # OLED big arena 6 samples, 46 instructions
+sub_833CD550 # OLED big arena 6 samples, 42 instructions
+sub_833E2540 # OLED big arena 6 samples, 52 instructions
+sub_83765CF8 # OLED big arena 6 samples, 130 instructions
+sub_83304138 # OLED big arena 6 samples, 1592 instructions
+sub_83405968 # OLED big arena 6 samples, 336 instructions
+sub_82D90568 # OLED big arena 7 samples, 114 instructions
+sub_82A54508 # OLED big arena 6 samples, 126 instructions
+sub_83230208 # OLED big arena 8 samples, 76 instructions
+sub_8329F7C8 # OLED big arena 5 samples, 134 instructions
+sub_8377C4E0 # OLED big arena 7 samples, 824 instructions
+sub_8327A5B8 # OLED big arena 5 samples, 178 instructions
+sub_82D65CD0 # OLED big arena 6 samples, 60 instructions
+sub_833FD278 # OLED big arena 8 samples, 434 instructions
+sub_8265CBC8 # OLED big arena 9 samples, 66 instructions
+sub_82D6C868 # OLED big arena 9 samples, 330 instructions
+sub_83215948 # OLED big arena 9 samples, 176 instructions
+sub_83237F70 # OLED big arena 9 samples, 592 instructions
+sub_82B3C308 # OLED big arena 5 samples, 326 instructions
+sub_83286528 # OLED big arena 5 samples, 112 instructions
+sub_8330B1A0 # OLED big arena 5 samples, 96 instructions
+sub_831FC898 # OLED big arena 8 samples, 230 instructions
+sub_83234970 # OLED big arena 8 samples, 156 instructions
+sub_83280EF0 # OLED big arena 5 samples, 68 instructions
+sub_8315F430 # OLED big arena 9 samples, 314 instructions
+sub_8330B530 # OLED big arena 5 samples, 94 instructions
+sub_83217448 # OLED big arena 9 samples, 142 instructions
+sub_83287A30 # OLED big arena 5 samples, 136 instructions
+sub_82D68370 # OLED big arena 8 samples, 94 instructions
+sub_832166D0 # OLED big arena 9 samples, 90 instructions
+sub_83286EB8 # OLED big arena 5 samples, 182 instructions
+sub_832907A0 # OLED big arena 5 samples, 172 instructions
+sub_82A9DF88 # OLED big arena 5 samples, 54 instructions
+sub_83215E08 # OLED big arena 9 samples, 96 instructions
+sub_829EAD70 # OLED big arena 5 samples, 78 instructions
+sub_8331A8C0 # OLED big arena 5 samples, 152 instructions
+sub_8328E818 # OLED big arena 5 samples, 182 instructions
+sub_82B3EB58 # OLED big arena 5 samples, 82 instructions
+sub_82733970 # OLED big arena 5 samples, 228 instructions
+sub_833CAA20 # OLED big arena 6 samples, 92 instructions
+sub_82652BC0 # OLED big arena 5 samples, 56 instructions
+sub_8373F000 # OLED big arena 6 samples, 102 instructions
+sub_83218D00 # OLED big arena 8 samples, 204 instructions
+sub_82611300 # OLED big arena 5 samples, 58 instructions
+sub_82E4FBC8 # OLED big arena 5 samples, 156 instructions
+sub_82D77338 # OLED big arena 5 samples, 44 instructions
+sub_83738500 # OLED big arena 6 samples, 94 instructions
+sub_8343AAD8 # OLED big arena 5 samples, 116 instructions
+sub_82B72760 # OLED big arena 7 samples, 48 instructions
+sub_82A1F458 # OLED big arena 5 samples, 634 instructions
+sub_82F6A2D0 # OLED big arena 5 samples, 360 instructions
+sub_833C9288 # OLED big arena 5 samples, 46 instructions
+sub_8323A598 # OLED big arena 8 samples, 254 instructions
+sub_82E38ED0 # OLED big arena 5 samples, 82 instructions
+sub_832308B0 # OLED big arena 8 samples, 82 instructions
+sub_83405710 # OLED big arena 5 samples, 150 instructions
+sub_830D1AE8 # OLED big arena 5 samples, 308 instructions
+sub_83738728 # OLED big arena 6 samples, 194 instructions
+sub_826611D0 # OLED big arena 7 samples, 72 instructions
+sub_83217D88 # OLED big arena 8 samples, 212 instructions
+sub_826BBEB8 # OLED big arena 6 samples, 70 instructions
+sub_8315F918 # OLED big arena 8 samples, 40 instructions
+sub_837383F0 # OLED big arena 5 samples, 68 instructions
+sub_82DA8678 # OLED big arena 7 samples, 94 instructions
+sub_8359AF70 # OLED big arena 4 samples, 62 instructions
+sub_83764208 # OLED big arena 5 samples, 62 instructions
+sub_832880B0 # OLED big arena 4 samples, 42 instructions
+sub_83738BD8 # OLED big arena 7 samples, 286 instructions
+sub_8328FF20 # OLED big arena 4 samples, 100 instructions
+sub_832AC200 # OLED big arena 4 samples, 542 instructions
+sub_8326B4F0 # OLED big arena 4 samples, 106 instructions
+sub_82AA85A0 # OLED big arena 5 samples, 68 instructions
+sub_83269650 # OLED big arena 4 samples, 84 instructions
+sub_82AFBA10 # OLED big arena 4 samples, 70 instructions
+sub_8323A038 # OLED big arena 7 samples, 200 instructions
+sub_83280170 # OLED big arena 4 samples, 54 instructions
+sub_832863D8 # OLED big arena 4 samples, 84 instructions
+sub_82B3E9A0 # OLED big arena 4 samples, 110 instructions
+sub_83284998 # OLED big arena 4 samples, 226 instructions
+sub_826861D8 # OLED big arena 7 samples, 172 instructions
+sub_8326A5E8 # OLED big arena 4 samples, 84 instructions
+sub_83285588 # OLED big arena 4 samples, 84 instructions
+sub_8321DC00 # OLED big arena 7 samples, 48 instructions
+sub_82E30020 # OLED big arena 4 samples, 94 instructions
+sub_82E2D7C8 # OLED big arena 4 samples, 50 instructions
+sub_82DA5D80 # OLED big arena 4 samples, 284 instructions
+sub_82B1F6F0 # OLED big arena 4 samples, 42 instructions
+sub_82D679C0 # OLED big arena 6 samples, 102 instructions
+sub_82B4DE38 # OLED big arena 4 samples, 236 instructions
+sub_83231F40 # OLED big arena 5 samples, 254 instructions
+sub_832EBDC0 # OLED big arena 4 samples, 226 instructions
+sub_82614358 # OLED big arena 6 samples, 94 instructions
+sub_826B2808 # OLED big arena 6 samples, 406 instructions
+sub_82A64740 # OLED big arena 4 samples, 128 instructions
+sub_82B6BA68 # OLED big arena 4 samples, 56 instructions
+sub_826E4E68 # OLED big arena 4 samples, 50 instructions
+sub_833D8EC8 # OLED big arena 4 samples, 40 instructions
+sub_82F7C298 # OLED big arena 4 samples, 258 instructions
+sub_82D6AA60 # OLED big arena 4 samples, 90 instructions
+sub_82D9ECB0 # OLED big arena 4 samples, 134 instructions
+sub_83230D88 # OLED big arena 7 samples, 178 instructions
+sub_82DF6298 # OLED big arena 4 samples, 528 instructions
+sub_830C8950 # OLED big arena 4 samples, 264 instructions
+sub_830CA300 # OLED big arena 4 samples, 294 instructions
+sub_833CDE70 # OLED big arena 5 samples, 186 instructions
+sub_8313A870 # OLED big arena 4 samples, 168 instructions
+sub_830BF048 # OLED big arena 4 samples, 110 instructions
+sub_830CA170 # OLED big arena 4 samples, 100 instructions
+sub_830DB6A8 # OLED big arena 4 samples, 398 instructions
+sub_82663620 # OLED big arena 5 samples, 276 instructions
+sub_82E4DC00 # OLED big arena 4 samples, 94 instructions
+sub_8373B680 # OLED big arena 4 samples, 70 instructions
+sub_83107668 # OLED big arena 4 samples, 218 instructions
+sub_8268F9C8 # OLED big arena 3 samples, 182 instructions
+sub_8321FB20 # OLED big arena 7 samples, 82 instructions
+sub_82A9F1E8 # OLED big arena 4 samples, 98 instructions
+sub_8340D5B8 # OLED big arena 6 samples, 154 instructions
+sub_8340B0A0 # OLED big arena 4 samples, 52 instructions
+sub_83020AF8 # OLED big arena 4 samples, 156 instructions
+sub_8344AE18 # OLED big arena 4 samples, 288 instructions
+sub_82686FC8 # OLED big arena 6 samples, 116 instructions
+sub_82E675B8 # OLED big arena 4 samples, 386 instructions
+sub_830C4FF0 # OLED big arena 4 samples, 440 instructions
+sub_82D88B08 # OLED big arena 4 samples, 158 instructions
+sub_82FAFA68 # OLED big arena 4 samples, 162 instructions
+sub_8374D8E0 # OLED big arena 4 samples, 46 instructions
+sub_830D4E18 # OLED big arena 4 samples, 146 instructions
+sub_82E4F9F0 # OLED big arena 4 samples, 60 instructions
+sub_8341AAE8 # OLED big arena 5 samples, 106 instructions
+sub_82AE7CB0 # OLED big arena 4 samples, 1722 instructions
+sub_832312B0 # OLED big arena 6 samples, 266 instructions
+sub_8313F5B0 # OLED big arena 4 samples, 260 instructions
+sub_826CA818 # OLED big arena 4 samples, 408 instructions
+sub_830CA798 # OLED big arena 4 samples, 226 instructions
+sub_833B9998 # OLED big arena 4 samples, 136 instructions
+sub_83734ED8 # OLED big arena 4 samples, 60 instructions
+sub_83599028 # OLED big arena 5 samples, 94 instructions
+sub_8321EAB8 # OLED big arena 6 samples, 148 instructions
+sub_8266CA48 # OLED big arena 5 samples, 42 instructions
+sub_83027798 # OLED big arena 6 samples, 92 instructions
+sub_833B7DD0 # OLED big arena 5 samples, 218 instructions
+sub_82ACF6D8 # OLED big arena 4 samples, 180 instructions
+sub_831F4A60 # OLED big arena 5 samples, 132 instructions
+sub_82662A28 # OLED big arena 6 samples, 52 instructions
+sub_83220AC8 # OLED big arena 6 samples, 66 instructions
+sub_826AC3F0 # OLED big arena 3 samples, 284 instructions
+sub_8373BA48 # OLED big arena 4 samples, 224 instructions
+sub_82D687D0 # OLED big arena 6 samples, 70 instructions
+sub_83028330 # OLED big arena 6 samples, 358 instructions
+sub_83266628 # OLED big arena 3 samples, 68 instructions
+sub_83238B48 # OLED big arena 6 samples, 320 instructions
+sub_83288FA8 # OLED big arena 3 samples, 236 instructions
+sub_8373D678 # OLED big arena 5 samples, 164 instructions
+sub_83293BB0 # OLED big arena 3 samples, 284 instructions
+sub_826744E8 # OLED big arena 4 samples, 78 instructions
+sub_833B8DB8 # OLED big arena 4 samples, 62 instructions
+sub_82AA8130 # OLED big arena 3 samples, 176 instructions
+sub_82651518 # OLED big arena 3 samples, 66 instructions
+sub_83211C78 # OLED big arena 6 samples, 84 instructions
+sub_837D91A8 # OLED big arena 6 samples, 538 instructions
+sub_8373B308 # OLED big arena 5 samples, 158 instructions
+sub_832982E0 # OLED big arena 4 samples, 136 instructions
+sub_82FD3288 # OLED big arena 5 samples, 86 instructions
+sub_833CDDB0 # OLED big arena 4 samples, 48 instructions
+sub_82E46928 # OLED big arena 3 samples, 88 instructions
+sub_8328F440 # OLED big arena 4 samples, 136 instructions
+sub_832A7778 # OLED big arena 3 samples, 124 instructions
+sub_8340CDF0 # OLED big arena 4 samples, 134 instructions
+sub_82AFB770 # OLED big arena 3 samples, 54 instructions
+sub_8328BAE0 # OLED big arena 3 samples, 174 instructions
+sub_8343F3E8 # OLED big arena 3 samples, 142 instructions
+sub_82B32CD0 # OLED big arena 3 samples, 162 instructions
+sub_8322EDD8 # OLED big arena 4 samples, 162 instructions
+sub_832689E0 # OLED big arena 3 samples, 520 instructions
+sub_82FC51B0 # OLED big arena 4 samples, 100 instructions
+sub_8264F180 # OLED big arena 3 samples, 78 instructions
+sub_82A9C408 # OLED big arena 3 samples, 146 instructions
+sub_82739F40 # OLED big arena 4 samples, 56 instructions
+sub_835898F8 # OLED big arena 5 samples, 282 instructions
+sub_82B60138 # OLED big arena 3 samples, 138 instructions
+sub_83296428 # OLED big arena 3 samples, 250 instructions
+sub_832F7730 # OLED big arena 3 samples, 128 instructions
+sub_83318108 # OLED big arena 3 samples, 122 instructions
+sub_83216170 # OLED big arena 5 samples, 176 instructions
+sub_82D688E8 # OLED big arena 5 samples, 56 instructions
+sub_832A0048 # OLED big arena 3 samples, 126 instructions
+sub_833FCE20 # OLED big arena 5 samples, 124 instructions
+sub_82D7B228 # OLED big arena 3 samples, 78 instructions
+sub_826BCCD0 # OLED big arena 3 samples, 48 instructions
+sub_82B33490 # OLED big arena 3 samples, 204 instructions
+sub_826AC860 # OLED big arena 3 samples, 144 instructions
+sub_82E722A0 # OLED big arena 3 samples, 152 instructions
+sub_82EEBB40 # OLED big arena 3 samples, 58 instructions
+sub_82B3DEB8 # OLED big arena 3 samples, 46 instructions
+sub_8264AFB0 # OLED big arena 3 samples, 118 instructions
+sub_82622628 # OLED big arena 3 samples, 118 instructions
+sub_8340DFF0 # OLED big arena 4 samples, 130 instructions
+sub_826CF808 # OLED big arena 3 samples, 78 instructions
+sub_838304A0 # OLED big arena 4 samples, 126 instructions
+sub_82B771D0 # OLED big arena 4 samples, 940 instructions
+sub_82E5DAB0 # OLED big arena 3 samples, 110 instructions
+sub_83215400 # OLED big arena 5 samples, 52 instructions
+sub_82E4B3C0 # OLED big arena 3 samples, 174 instructions
+sub_826C7C58 # OLED big arena 3 samples, 48 instructions
+sub_830D1FB8 # OLED big arena 3 samples, 306 instructions
+sub_83160748 # OLED big arena 5 samples, 508 instructions
+sub_8321E1F8 # OLED big arena 5 samples, 160 instructions
+sub_82E45588 # OLED big arena 3 samples, 110 instructions
+sub_82ACFD48 # OLED big arena 3 samples, 160 instructions
+sub_83229530 # OLED big arena 3 samples, 92 instructions
+sub_831A0D08 # OLED big arena 3 samples, 736 instructions
+sub_8267C1C0 # OLED big arena 4 samples, 532 instructions
+sub_82AD4B90 # OLED big arena 3 samples, 210 instructions
+sub_830E02F0 # OLED big arena 3 samples, 248 instructions
+sub_82AE0898 # OLED big arena 3 samples, 182 instructions
+sub_831618A0 # OLED big arena 5 samples, 266 instructions
+sub_82E5D2A0 # OLED big arena 3 samples, 166 instructions
+sub_8342E728 # OLED big arena 3 samples, 74 instructions
+sub_82D7B9E0 # OLED big arena 3 samples, 42 instructions
+sub_82E30580 # OLED big arena 3 samples, 52 instructions
+sub_8313ECE8 # OLED big arena 3 samples, 258 instructions
+sub_82DBE968 # OLED big arena 3 samples, 418 instructions
+sub_82E42060 # OLED big arena 3 samples, 78 instructions
+sub_831F5238 # OLED big arena 3 samples, 184 instructions
+sub_8313AB10 # OLED big arena 3 samples, 220 instructions
+sub_833D1B78 # OLED big arena 3 samples, 78 instructions
+sub_8373C898 # OLED big arena 3 samples, 70 instructions
+sub_82D7BBD8 # OLED big arena 3 samples, 50 instructions
+sub_82D92C50 # OLED big arena 3 samples, 156 instructions
+sub_82D88FC0 # OLED big arena 3 samples, 198 instructions
+sub_83430D28 # OLED big arena 3 samples, 94 instructions
+sub_82EBC9C8 # OLED big arena 3 samples, 552 instructions
+sub_82FE2B30 # OLED big arena 3 samples, 294 instructions
+sub_830DDE20 # OLED big arena 3 samples, 142 instructions
+sub_8374A618 # OLED big arena 3 samples, 298 instructions
+sub_82D90730 # OLED big arena 4 samples, 84 instructions
+sub_831FBC80 # OLED big arena 3 samples, 44 instructions
+sub_83738678 # OLED big arena 3 samples, 44 instructions
+sub_82D88D80 # OLED big arena 3 samples, 144 instructions
+sub_83202850 # OLED big arena 3 samples, 42 instructions
+sub_82DB7F70 # OLED big arena 3 samples, 358 instructions
+sub_82FE2FC8 # OLED big arena 3 samples, 568 instructions
+sub_82FC5060 # OLED big arena 3 samples, 84 instructions
+sub_82EF35C0 # OLED big arena 3 samples, 178 instructions
+sub_82D6BA78 # OLED big arena 5 samples, 184 instructions
+sub_8265A8E0 # OLED big arena 3 samples, 60 instructions
+sub_8321FC68 # OLED big arena 5 samples, 414 instructions
+sub_82B7C2D0 # OLED big arena 4 samples, 1704 instructions
+sub_826C1F80 # OLED big arena 3 samples, 46 instructions
+sub_826BC340 # OLED big arena 3 samples, 42 instructions
+sub_8344CCE8 # OLED big arena 4 samples, 456 instructions
+sub_82E5CA88 # OLED big arena 4 samples, 78 instructions
+sub_83228450 # OLED big arena 5 samples, 148 instructions
+sub_82626C48 # OLED big arena 3 samples, 54 instructions
+sub_83211DC8 # OLED big arena 5 samples, 80 instructions
+sub_833F38E0 # OLED big arena 3 samples, 788 instructions
+sub_83221990 # OLED big arena 4 samples, 90 instructions
+sub_83758870 # OLED big arena 4 samples, 50 instructions
+sub_834245E0 # OLED big arena 3 samples, 110 instructions
+sub_83867A30 # OLED big arena 5 samples, 518 instructions
+sub_83221718 # OLED big arena 5 samples, 158 instructions
+sub_826CAE78 # OLED big arena 3 samples, 324 instructions
+sub_8377BF18 # OLED big arena 3 samples, 110 instructions
+sub_8340D820 # OLED big arena 4 samples, 86 instructions
+sub_83736308 # OLED big arena 3 samples, 68 instructions
+sub_83755328 # OLED big arena 3 samples, 74 instructions
+sub_82690540 # OLED big arena 4 samples, 184 instructions
+sub_82AD0DE8 # OLED big arena 3 samples, 430 instructions
+sub_831F4828 # OLED big arena 3 samples, 142 instructions
+sub_83220778 # OLED big arena 4 samples, 112 instructions
+sub_83580800 # OLED big arena 3 samples, 66 instructions
+sub_83597588 # OLED big arena 3 samples, 86 instructions
+sub_8373B798 # OLED big arena 3 samples, 172 instructions
+sub_8322FFE8 # OLED big arena 4 samples, 136 instructions
+sub_837360E0 # OLED big arena 3 samples, 40 instructions
+sub_83421498 # OLED big arena 3 samples, 584 instructions
+sub_82E46168 # OLED big arena 3 samples, 54 instructions
+sub_83778C80 # OLED big arena 3 samples, 94 instructions
+sub_8342FFB8 # OLED big arena 3 samples, 46 instructions
+sub_82D6B250 # OLED big arena 4 samples, 66 instructions
+sub_8320A7E0 # OLED big arena 3 samples, 222 instructions
+sub_8377C288 # OLED big arena 3 samples, 86 instructions
+sub_8323A990 # OLED big arena 4 samples, 118 instructions
+sub_83210738 # OLED big arena 4 samples, 154 instructions
+sub_826854E8 # OLED big arena 4 samples, 126 instructions
+sub_837D8A00 # OLED big arena 4 samples, 490 instructions
+sub_82B72038 # OLED big arena 3 samples, 196 instructions
+sub_8320F4C0 # OLED big arena 4 samples, 40 instructions

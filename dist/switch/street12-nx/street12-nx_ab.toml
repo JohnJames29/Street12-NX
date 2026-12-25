@@ -1,0 +1,82 @@
+# street12-nx_ab.toml: the test toml with the in-run A/B list (made by tools/make_street12_tomls.py from app/street12_switch.toml)
+# FIFA Street (2012) for the Switch (street12-nx): your options. Every other setting is built into the NRO
+# (app/street12_switch_defaults.toml). Delete this file and the game writes it again at the next start.
+# Settings of the earlier Street12-NX builds that this build does not know are ignored with a log line
+# (docs/street12-ultimate-notes.md has the list); game_data_root, user_data_root and cache_root still work.
+
+# Samples per pixel of edge smoothing (MSAA): 1 (off, the default), 2 or 4. More gives smoother edges and more GPU work.
+msaa_level = 1
+
+# Frame rate: "60" (the default: steady 60 fps pacing at 1.00x gameplay speed), "30", or "Off".
+frame_cap = "60"
+
+# Native resolution switching: 1280x720 handheld/tabletop and 1920x1080 docked (fixed native resolution, DRS off).
+banjo_renut_render_height_handheld = 720
+banjo_renut_render_height_docked = 1080
+banjo_renut_display_height_docked = 1080
+banjo_renut_dynamic_resolution_handheld = false
+banjo_renut_dynamic_resolution_docked = false
+# SMAA edge smoothing (docked): false (the default) or true (more GPU work a frame).
+banjo_renut_smaa = false
+
+# Face buttons by position, as on an Xbox pad (bottom = A). false = by letter.
+input_xbox_layout = true
+
+# Single Joy-Cons are held sideways, one per player.
+input_joycon_sideways = true
+# With it, a single Joy-Con's stick is turned for the sideways grip.
+input_joycon_sideways_stick = true
+
+# Button mapping for each player: the Switch buttons that press each Xbox button. Empty = default.
+# Buttons: A B X Y L R ZL ZR PLUS MINUS LSTICK RSTICK UP DOWN LEFT RIGHT SL SR NONE. Example: a = "B, ZR"
+
+# A test install beside the player's: the game files of sdmc:/switch/street12-nx/ (read only); profiles, cache and
+# logs stay in this NRO's own folder.
+game_data_root = "/switch/street12-nx/GameData"
+# The test session's logs (street12-nx_play.toml has warnings and errors only): logs/rex/ next to the NRO. Please
+# send that folder back after a test.
+log_level = "info"
+log_file_writer = true
+switch_profile_stacks = true
+# In-run A/B (the base's banjo_renut_ab_targets): each target is switched on and off for 30 s each, in turn, and
+# the 10 s report has a "[renut A/B]" line per target with its halves so far. 25 the lean executor, 28 render-state
+# numbers by content, 22 whole-buffer copies, 26 setters marking only changed values, 33 merged draws, 42 mesh
+# objects; 1 the control (does nothing on deko3d: its halves show the noise). Compare a scene by frame, not by time.
+banjo_renut_ab_targets = "25,28,22,26,33,42,1"
+banjo_renut_ab_s = 30
+
+[input_p1]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""
+
+[input_p2]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""

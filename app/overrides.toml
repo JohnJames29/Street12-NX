@@ -1,0 +1,61 @@
+# street12-nx: function boundaries of default.xex found by the analysis tools (tools/pointer_fixpoint.py,
+# tools/built_ptr_scan.py, tools/runtime_gap_resolver.py) and jump tables (tools/switch_check.py), each with its
+# evidence. fifadllzf.xex.dll's and FootballCompEngzf.xex.dll's are in their own configs (config/*_funcs.toml).
+
+[functions]
+
+# street12-nx (2026-11-28): functions reached only through a pointer, found after the first PC boot stopped with
+# "Call to invalid or unregistered function at guest address 0x82611FC0" (a vtable thunk `mr r3,r4; b 0x82697A60`):
+# tools/street12_data_ptrs.py (code addresses stored in .rdata / .data after a terminator) and tools/built_ptr_scan.py
+# --base (addresses built with lis + addi / ori), each kept only when tools/find_gaps.py --check puts it in an
+# unclaimed gap (candidates inside a function's body, jump-table cases, are left out). The evidence on each line.
+0x820529E0 = { }  # built at 0x820534A4 0x82053534 0x820535C4 0x82053654
+0x820550E0 = { }  # built at 0x8206058C
+0x82055188 = { }  # built at 0x82060F3C
+0x82092408 = { }  # stored at 0x820057C0, 0x820057C8
+0x82094680 = { }  # stored at 0x820058A0
+0x8211DF98 = { }  # stored at 0x8201B510
+0x82120240 = { }  # stored at 0x8201B5FC, 0x8201B724, 0x8201B8CC (+2 more)
+0x82120248 = { }  # stored at 0x8201B5DC, 0x8201B704, 0x8201B8AC (+2 more)
+0x82120250 = { }  # stored at 0x8201B5C4, 0x8201B6EC, 0x8201B894 (+2 more)
+0x82120258 = { }  # stored at 0x8201B604
+0x82120268 = { }  # stored at 0x8201B5EC, 0x8201B714, 0x8201B8BC (+2 more)
+0x82120270 = { }  # stored at 0x8201B600, 0x8201B728, 0x8201B8D0 (+2 more)
+0x82120278 = { }  # stored at 0x8201B5F8, 0x8201B720, 0x8201B8C8 (+2 more)
+0x82120280 = { }  # stored at 0x8201B620, 0x8201B748, 0x8201B8F0
+0x821202D8 = { }  # stored at 0x8201B5B8, 0x8201B6E0, 0x8201B888
+0x82125380 = { }  # stored at 0x8201B974
+0x82125390 = { }  # stored at 0x8201B960, 0x8201B9D8
+0x82125398 = { }  # stored at 0x8201B5C0, 0x8201B6E8, 0x8201B890 (+2 more)
+0x821253A0 = { }  # stored at 0x8201B928, 0x8201B9A0
+0x821253A8 = { }  # stored at 0x8201B990
+0x82126740 = { }  # stored at 0x8201B9EC
+0x82126750 = { }  # stored at 0x8201B5D4, 0x8201B6FC, 0x8201B8A4 (+2 more)
+0x82126758 = { }  # stored at 0x8201B5D8, 0x8201B700, 0x8201B8A8 (+2 more)
+0x82126760 = { }  # stored at 0x8201B5CC, 0x8201B6F4, 0x8201B89C (+2 more)
+0x82126768 = { }  # stored at 0x8201B5C8, 0x8201B6F0, 0x8201B898 (+2 more)
+0x82126770 = { }  # stored at 0x8201BA08
+0x82126EC8 = { }  # stored at 0x8201BB14
+0x82127C40 = { }  # stored at 0x8201BAAC
+0x82128998 = { }  # stored at 0x8201BB70
+0x8212B7A8 = { }  # stored at 0x8201BD54
+0x8212BA38 = { }  # stored at 0x8201BD14
+0x82139EB8 = { }  # stored at 0x8201FBD4
+0x82139EC0 = { }  # stored at 0x8201FBE4
+0x8213B640 = { }  # stored at 0x8201FC80
+
+# street12-nx (2026-11-28): more of the same, absorbed by the generator into the function before them (the second PC
+# boot stopped at 0x8335BA98, built at 0x8335BB?? and called through ctr): the word before is a terminator and the
+# enclosing generated function has no label at the address (nothing in it jumps there or falls into it). Candidates
+# with a label (jump-table cases) and those inside 0x8272ACE8-0x8272B530 (the hand entry above) are left out.
+0x820AA428 = { }  # built at 0x820AA5E4
+0x82103928 = { }  # stored at 0x8203DDA0
+0x821050FC = { }  # stored at 0x8203DDE8
+0x82105274 = { }  # stored at 0x8203DDF8
+0x821144EC = { }  # stored at 0x8203DFA8
+0x8211B7A8 = { }  # stored at 0x8203E0F0
+0x82135BB8 = { }  # stored at 0x8203E100, 0x8203E108
+0x821385A0 = { }  # stored at 0x8203E120
+
+# CR save helper reading cr1..cr7 (tools/read_before_write.py).
+0x82109330 = { share_registers = true }

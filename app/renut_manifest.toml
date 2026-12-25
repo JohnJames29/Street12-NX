@@ -1,0 +1,30 @@
+[project]
+sdk_version = "0.10.0"
+name = "renut"
+
+# street12-nx (2026-11-28): FIFA Street (2012), title 4541097B, XDK 2.0.20764. Three modules (docs/street12-ultimate-
+# notes.md, "The modules"): default.xex is the launcher (fifalauncherzf.exe); the game, with its own Direct3D, is
+# fifadllzf.xex.dll; World Tour loads FootballCompEngzf.xex.dll from the disc's DLC folder. Paths are relative to app/
+# (app/assets is a junction to the extracted disc).
+[entrypoint]
+file_path = "assets/default.xex"
+out_directory_path = "generated"
+includes = [
+ "renut_config.toml"
+]
+
+[[modules]]
+guest_path = "game:\\fifadllzf.xex.dll"
+file_path = "assets/fifadllzf.xex.dll"
+out_directory_path = "generated/fifadllzf"
+includes = [
+ "config/fifadllzf_config.toml"
+]
+
+[[modules]]
+guest_path = "game:\\dlc\\dlc_FootballCompEng\\dlc\\FootballCompEng\\FootballCompEngzf.xex.dll"
+file_path = "assets/dlc/dlc_FootballCompEng/dlc/FootballCompEng/FootballCompEngzf.xex.dll"
+out_directory_path = "generated/footballcompeng"
+includes = [
+ "config/footballcompeng_config.toml"
+]

@@ -1,0 +1,8 @@
+# street12-nx (2026-11-28): FIFA Street (2012) FootballCompEngzf.xex.dll, World Tour's competition engine (the disc's
+# DLC folder; image 0x88000000+0xB0000, imports the kernel only). Function boundaries from the FIFA Street Android port.
+includes = [
+"street12_codegen_keys.toml",
+"footballcompeng_funcs.toml",
+]
+
+project_name = "renut"

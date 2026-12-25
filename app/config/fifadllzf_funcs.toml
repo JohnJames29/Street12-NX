@@ -1,0 +1,440 @@
+# FIFA Street (2012), fifadllzf.xex.dll: function boundaries, from the FIFA Street Android port
+# (https://github.com/kurkobein112-bit/FIFA-STREET-2012-ANDROID, e751a484, game-template/config/fifadllzf_overrides.toml),
+# MIT licence, Copyright (c) 2026 SAMUELITODAVILA; credits in its CREDITS.md (SamuelitoDaVila, AnDr3zF, Emran_Ahm3d and
+# the listed contributors).
+#
+# street12-nx (2026-11-28): only the Android file's hand-written section is taken (its first 17 entries, below). The rest
+# of it (57,138 entries, "Auto-imported from XenonRecomp mapping") is left out, with this evidence from the base's
+# generator on this game:
+#   - 53,564 of them each declared a 4-byte function over a zero padding word (the word at the address is 0x00000000
+#     in the loaded image, byte-identical to the original project's dump): separators the base's generator does not
+#     need (it splits code regions at zero words) and warned "not in any code region" for;
+#   - the other 3,574 split code the base's analysis keeps whole: the case blocks of jump tables and chains of small
+#     accessors that share one tail (e.g. 0x828D02E0-0x828D0393, ten 16-byte stubs branching into `lwz r3,-16(r1);
+#     blr` at 0x828D038C) became separate functions, and 688 branches between them were left as REX_FATAL ("Unresolved
+#     b target"), each a stop at run time;
+#   - with .pdata alone the base's generator stops on 12 "target not in any function" tail branches: exactly the
+#     targets of the hand-written entries below, which declare them.
+
+[functions]
+# Internal blocks and shared epilogue belong to the allocation routine.
+0x8272ACE8 = { end = 0x8272B530 }
+
+# BEGIN FIFA BULK FUNCTIONS
+0x83C53188 = { end = 0x83C5318C }
+# END FIFA BULK FUNCTIONS
+
+0x826BBCF8 = { end = 0x826BBD00 }
+0x82783960 = { end = 0x82783978 }
+0x831D7800 = { end = 0x831D7814 }
+0x831CF998 = { end = 0x831CF9AC }
+0x82C62350 = { end = 0x82C6235C }
+0x83804B68 = { end = 0x83804C5C }
+0x82797AE8 = { end = 0x82797AFC }
+0x8279E5B8 = { end = 0x8279E5E0 }
+0x826DB470 = { end = 0x826DB47C }
+0x8275E510 = { end = 0x8275E528 }
+0x831DA288 = { end = 0x831DA2A0 }
+0x831CE980 = { end = 0x831CE988 }
+0x83A7BFA0 = { end = 0x83A7BFAC }
+0x83A7BC58 = { end = 0x83A7BC64 }
+0x82612A48 = { end = 0x82612A4C }
+
+0x82611F28 = { end = 0x82611F34 }
+
+# street12-nx (2026-11-28): two functions after a blr reached only by a tail branch (no .pdata entry, no bl), which the
+# base's generator left as "Unresolved conditional branch" / "Unresolved b target" REX_FATALs (tools/ppc_dis.py):
+#   0x826D3878: sub_826D3620 is `mr r3,r4; b 0x826D3878`; 0x826D3878 reads a 1-4 byte field by the type bits of the
+#     halfword at r3 (`andi. r9,r10,0x3EFF; cmplwi cr6,r9,4347; bne cr6,0x826D38E8` ... `mr r3,r11; blr`).
+#   0x82EB07E0: sub_82EB0848's last case is `mr r4,r11; b 0x82EB07E0`; 0x82EB07E0 fills a record at r5 from r4
+#     (`lwz r11,116(r4); stw r11,0(r5)` ... `blr` at 0x82EB0844).
+0x826D3878 = { end = 0x826D38F0 }
+0x82EB07E0 = { end = 0x82EB0848 }
+
+# street12-nx (2026-11-28): functions reached only through a pointer, found after the first PC boot stopped with
+# "Call to invalid or unregistered function at guest address 0x82611FC0" (a vtable thunk `mr r3,r4; b 0x82697A60`):
+# tools/street12_data_ptrs.py (code addresses stored in .rdata / .data after a terminator) and tools/built_ptr_scan.py
+# --base (addresses built with lis + addi / ori), each kept only when tools/find_gaps.py --check puts it in an
+# unclaimed gap (candidates inside a function's body, jump-table cases, are left out). The evidence on each line.
+0x82611FC0 = { }  # stored at 0x823021A8
+0x82611FF8 = { }  # stored at 0x82302170
+0x826120C8 = { }  # stored at 0x823021D0
+0x826120D0 = { }  # built at 0x82626B2C
+0x82628AD0 = { }  # built at 0x8262E1B0
+0x8265DDD8 = { }  # stored at 0x83C6AF84
+0x8269BC18 = { }  # built at 0x8269BC64
+0x826A0B00 = { }  # built at 0x826A0B10
+0x826D03B8 = { }  # stored at 0x8231302C
+0x826D54E0 = { }  # stored at 0x83C74CDC
+0x826E9578 = { }  # stored at 0x82316C08
+0x826E9590 = { }  # stored at 0x82316C14
+0x8275E728 = { }  # stored at 0x82331BD0, 0x82331BD4, 0x82334700 (+7 more)
+0x8275FCF0 = { }  # stored at 0x8232B3A8
+0x8275FEA0 = { }  # stored at 0x8232B9DC
+0x8275FFB0 = { }  # stored at 0x8232BE38
+0x8275FFD0 = { }  # stored at 0x8232C170
+0x827600A0 = { }  # stored at 0x8232C0D8
+0x827600C0 = { }  # stored at 0x8232C0DC
+0x827600E0 = { }  # stored at 0x8232C0F4
+0x82760100 = { }  # stored at 0x8232C104
+0x82760120 = { }  # stored at 0x8232C1B0
+0x82760140 = { }  # stored at 0x8232C1B4
+0x82760438 = { }  # stored at 0x8232C234
+0x827605D0 = { }  # stored at 0x8232C49C
+0x827606F8 = { }  # stored at 0x82338C10
+0x82760CE0 = { }  # stored at 0x82339094
+0x82760D00 = { }  # stored at 0x823390AC
+0x82760D20 = { }  # stored at 0x823390B4
+0x82760D40 = { }  # stored at 0x823390D4
+0x82760FA8 = { }  # stored at 0x82332FA0
+0x82761FE8 = { }  # stored at 0x8232D26C
+0x82765FF8 = { }  # stored at 0x8233A2B8
+0x827669A8 = { }  # stored at 0x8233A1D8
+0x827669C8 = { }  # stored at 0x8233A1BC
+0x827669E8 = { }  # stored at 0x8233A1C0
+0x82766A30 = { }  # stored at 0x8233A1B4
+0x8276BDC8 = { }  # stored at 0x8230CA20, 0x82321038, 0x823303AC (+39 more)
+0x82771120 = { }  # stored at 0x8232A184
+0x82772E78 = { }  # stored at 0x823314F4
+0x827741E8 = { }  # stored at 0x8233B2E8, 0x8233B3A0
+0x82776958 = { }  # stored at 0x8232AE6C, 0x82331D40
+0x82776978 = { }  # stored at 0x8232AE8C
+0x82776980 = { }  # stored at 0x8232AE74, 0x82331D48
+0x8277DF00 = { }  # stored at 0x82332ED4
+0x82783818 = { }  # stored at 0x82339C98
+0x82783868 = { }  # stored at 0x82339C90
+0x82783888 = { }  # stored at 0x82339C8C
+0x827838A0 = { }  # stored at 0x82339C80
+0x827838B8 = { }  # stored at 0x82339CA8
+0x827838D0 = { }  # stored at 0x82339CAC
+0x82783900 = { }  # stored at 0x82339CB0
+0x82783930 = { }  # stored at 0x82339CB8
+0x82783978 = { }  # stored at 0x82339CCC
+0x82783990 = { }  # stored at 0x82339CD4
+0x827839A8 = { }  # stored at 0x82339CD8
+0x827839C0 = { }  # stored at 0x82339CF8
+0x827839F0 = { }  # stored at 0x82339D00
+0x827970E8 = { }  # stored at 0x8232AE78, 0x82331D4C
+0x8279BB78 = { }  # stored at 0x82332A9C
+0x8279BB98 = { }  # stored at 0x82332AC4
+0x8279E5B0 = { }  # stored at 0x82332EF8, 0x82333050, 0x82334610
+0x8279F038 = { }  # stored at 0x82333138
+0x827A7A08 = { }  # stored at 0x82332F08, 0x82333060, 0x82334620
+0x827A7A18 = { }  # stored at 0x82332F0C, 0x82333064, 0x82334624
+0x827A7A98 = { }  # stored at 0x82334694, 0x824F4984
+0x827A7CA0 = { }  # stored at 0x82332F14, 0x8233306C, 0x8233462C
+0x827A7CA8 = { }  # stored at 0x82334640
+0x827A7CB0 = { }  # stored at 0x82332EF0, 0x82333048, 0x82334608
+0x827B6E60 = { }  # stored at 0x823372F8
+0x827BB8D0 = { }  # stored at 0x82337E08
+0x827BEDA0 = { }  # stored at 0x82332F18, 0x82333070, 0x82334630
+0x827C0D60 = { }  # stored at 0x823390BC
+0x827C0D80 = { }  # stored at 0x823390C0
+0x827C0DA0 = { }  # stored at 0x823390CC
+0x827C0DC0 = { }  # stored at 0x823390D0
+0x827C0DE0 = { }  # stored at 0x823390FC
+0x827C0E00 = { }  # stored at 0x82339100
+0x827C0E20 = { }  # stored at 0x82339104
+0x827C0E40 = { }  # stored at 0x823390D8
+0x827C0E60 = { }  # stored at 0x82339114
+0x827C3C40 = { }  # stored at 0x82339C5C
+0x827C3C58 = { }  # stored at 0x82339C60
+0x827C3C70 = { }  # stored at 0x82339C54
+0x827C3C88 = { }  # stored at 0x82339C4C
+0x827C3CA0 = { }  # stored at 0x82339C58
+0x827C3CB8 = { }  # stored at 0x82339C64
+0x827C3CD0 = { }  # stored at 0x82339C50
+0x827C3CE8 = { }  # stored at 0x82339C68
+0x827C3D00 = { }  # stored at 0x82339C6C
+0x827C3D18 = { }  # stored at 0x82339D1C
+0x827C3D30 = { }  # stored at 0x82339D20
+0x827C3D48 = { }  # stored at 0x82339D24
+0x827C3D60 = { }  # stored at 0x82339D28
+0x827C3D78 = { }  # stored at 0x82339CF0
+0x827C41C0 = { }  # stored at 0x82339EBC
+0x827C4C58 = { }  # stored at 0x8233A248
+0x827C4CD8 = { }  # stored at 0x8233A2C0
+0x827C4D88 = { }  # stored at 0x8233A2E0
+0x827EEF18 = { }  # stored at 0x8234146C
+0x827F24F8 = { }  # stored at 0x82341EF4
+0x827F2610 = { }  # stored at 0x82341EC0
+0x827F3170 = { }  # stored at 0x823420A4
+0x82804690 = { }  # stored at 0x82342990
+0x8280A600 = { }  # built at 0x82817CE8
+0x8280A610 = { }  # built at 0x82817A04 0x82844A0C 0x82845104 0x828453C4 0x82845AE0 0x8285E85C
+0x8280A620 = { }  # built at 0x828162A8 0x8284529C
+0x8280A630 = { }  # built at 0x82816518
+0x8280A640 = { }  # built at 0x82818050
+0x8280A650 = { }  # built at 0x82816690 0x82818500 0x8284507C 0x8285ED38
+0x8280A660 = { }  # built at 0x828182A0 0x82845308
+0x8280A670 = { }  # built at 0x828165D0 0x8285F72C 0x8285FEDC 0x82860484
+0x8280A680 = { }  # built at 0x82816C20
+0x8280A690 = { }  # built at 0x827D4D3C 0x82816AFC 0x82818DD0 0x82844EFC 0x828453A8
+0x8280A6A0 = { }  # built at 0x828183D0
+0x8280A6B0 = { }  # built at 0x82817624
+0x8280A6C0 = { }  # built at 0x827D4E0C 0x828184E0 0x82845204
+0x8281B9E8 = { }  # stored at 0x82344E88
+0x8281E890 = { }  # stored at 0x82345A7C
+0x8282C7F0 = { }  # built at 0x828024D0 0x82808084 0x8281615C 0x82816A38 0x8281889C 0x8282E44C 0x82844C54 0x82845BA4 0x8285E4C8 0x8285E56C 0x8285E8DC 0x8285ECC8 0x8285ED04 0x83440FB8
+0x8282C800 = { }  # built at 0x82808818 0x828163A4 0x8282E2C8 0x8282E948 0x82844E60 0x828457F8 0x82E8851C 0x82E885D4 0x82E886EC 0x82E8876C 0x82E8CE94 0x83440EB4
+0x8282C810 = { }  # built at 0x827FFFD8 0x82816954 0x828170B4 0x82817C20 0x8282EAD4 0x8282EE48 0x8282F048 0x828501F0 0x8285FC14 0x82862AD0
+0x8282C820 = { }  # built at 0x828023C0 0x8280240C 0x828085C4 0x82816978 0x82817064 0x82817F48 0x8282E878 0x82846180 0x8285EEC0
+0x8282C830 = { }  # built at 0x82816450 0x8282E9D0 0x82844FDC 0x828457C4 0x82846400 0x8285FB00 0x82E8881C
+0x8282C840 = { }  # built at 0x827FFEE8 0x82800048 0x82800070 0x828000A4 0x828000CC 0x82800340 0x82802478 0x82802D34 0x82807F3C 0x82816948 0x82817108 0x82817D2C 0x8282E6EC 0x8282EC84 0x82845518 0x8284F858 0x8284F91C 0x82851D68 0x8285FF60 0x82A11CA0 0x82A11D04 0x82A11D44 0x82E88540 0x82E88554 0x82E88568 0x82E8857C 0x82E88704 0x82E8871C 0x82E88734 0x82E8874C 0x82E88904
+0x8282C850 = { }  # built at 0x828086AC 0x82816334 0x82818C74 0x8282E31C 0x82844CC4 0x8285EF98
+0x8282C860 = { }  # built at 0x8281682C 0x8282E4DC 0x82844A58 0x82844F34 0x8284565C 0x82845B14 0x828463C0 0x8285E034 0x8285E478 0x8285F2B8 0x8285FA90
+0x8282C870 = { }  # built at 0x82802800 0x82807FF0 0x8280897C 0x82816A1C 0x82817DDC 0x8282E86C 0x82844BEC 0x8284F9B0 0x828601CC 0x82E885E8 0x82E88610 0x83440E80
+0x8282C880 = { }  # built at 0x82808788 0x82817E60 0x8282E398 0x82844AA4 0x82844D80 0x82845B64 0x83440EAC
+0x8282C890 = { }  # built at 0x8284597C 0x82845A04 0x8285E754
+0x8283B868 = { }  # stored at 0x8234C3EC
+0x82852CC0 = { }  # stored at 0x8234EC00
+0x82852CF0 = { }  # stored at 0x8234EB88
+0x82857FB0 = { }  # stored at 0x8234FD0C
+0x82858CD8 = { }  # stored at 0x8234F9A4
+0x82858D98 = { }  # built at 0x8285B31C 0x8285B528 0x8285B714
+0x82858DA8 = { }  # built at 0x8285C068
+0x82858DB8 = { }  # built at 0x8285C584 0x8285C76C
+0x82858DC8 = { }  # built at 0x8285DA44
+0x82858DD8 = { }  # built at 0x8285B160
+0x82858DE8 = { }  # built at 0x8285B7CC
+0x82858DF8 = { }  # built at 0x8285B898
+0x82858E08 = { }  # built at 0x8285EA98
+0x82858E18 = { }  # built at 0x8285BD14
+0x82858E28 = { }  # built at 0x8285B9C0 0x828605E4
+0x82858E38 = { }  # built at 0x8285BDF8
+0x82858E48 = { }  # built at 0x8285DB10
+0x82858E58 = { }  # built at 0x8285B058
+0x82858E68 = { }  # built at 0x8285C17C 0x8285E690
+0x82858E78 = { }  # built at 0x8285BF78
+0x82858E88 = { }  # built at 0x8285C2F8
+0x8285DA18 = { }  # stored at 0x82350434
+0x82860BB8 = { }  # built at 0x82863584
+0x82869578 = { }  # stored at 0x82351F08
+0x8286EF28 = { }  # stored at 0x823538B8
+0x82880630 = { }  # stored at 0x823561B8
+0x82880660 = { }  # stored at 0x82356254
+0x828BCF90 = { }  # stored at 0x83C7B1F8
+0x828BE260 = { }  # stored at 0x83C7B44C
+0x829210C0 = { }  # stored at 0x82361984
+0x829EB048 = { }  # stored at 0x82372248
+0x829EB078 = { }  # stored at 0x82372260
+0x829EB0B0 = { }  # stored at 0x8237227C
+0x829EB0C0 = { }  # stored at 0x82372284
+0x829EB1D8 = { }  # stored at 0x823722B4
+0x829EB1E8 = { }  # stored at 0x823722BC
+0x829EB1F0 = { }  # stored at 0x823722C0
+0x829EB1F8 = { }  # stored at 0x823722C8
+0x829EB200 = { }  # stored at 0x823722C4
+0x829EB210 = { }  # stored at 0x823722D0
+0x829EB218 = { }  # stored at 0x823722D4
+0x829EB220 = { }  # stored at 0x823722D8
+0x829EB228 = { }  # stored at 0x823722DC
+0x82A508E8 = { }  # stored at 0x8237A784
+0x82A5EFC8 = { }  # stored at 0x8237BB60, 0x8237BB94
+0x82A77CE0 = { }  # stored at 0x8237E5E0, 0x8237E718
+0x82AB0870 = { }  # stored at 0x82383C68
+0x82AB0888 = { }  # stored at 0x82383C6C
+0x82AB3E18 = { }  # stored at 0x823843BC
+0x82AB3E30 = { }  # stored at 0x823843C0
+0x82AB3E48 = { }  # stored at 0x82384410
+0x82ADA580 = { }  # stored at 0x8238687C
+0x82ADA588 = { }  # stored at 0x82386884
+0x82B0D660 = { }  # stored at 0x8238994C
+0x82B2FB10 = { }  # stored at 0x8238A668, 0x8238E8F0, 0x8238FC40
+0x82BAF870 = { }  # built at 0x82BA73B4
+0x82C69C50 = { }  # stored at 0x823AB964
+0x82C769C0 = { }  # stored at 0x823AC040, 0x83C87D50
+0x82CFD810 = { }  # stored at 0x823B4F0C
+0x82D315F0 = { }  # stored at 0x823B73C8
+0x82D36E58 = { }  # stored at 0x823B9290, 0x823B9324
+0x82D3F968 = { }  # stored at 0x823B926C
+0x82D61F88 = { }  # stored at 0x83CC5ABC, 0x83CC5AC4
+0x82D7AB08 = { }  # stored at 0x823BD120
+0x82E2E5A0 = { }  # stored at 0x823C3AD4, 0x823C3BFC, 0x823C3D24
+0x82EAE6E0 = { }  # stored at 0x823C94AC
+0x82EAE778 = { }  # stored at 0x823C94C4
+0x82EAE7B8 = { }  # stored at 0x823C94D8, 0x823C97E0
+0x82EAE858 = { }  # stored at 0x823C94F8, 0x823C9800, 0x823C9AA8
+0x82EAE868 = { }  # stored at 0x823C9504, 0x823C980C, 0x823C9AB4
+0x82EB1900 = { }  # stored at 0x823C9FC0
+0x82EBC4B8 = { }  # stored at 0x823C95E4, 0x823C98EC, 0x823C9B94
+0x82EBC4C0 = { }  # stored at 0x823C95E8, 0x823C98F0, 0x823C9B98
+0x82EBC678 = { }  # stored at 0x823C9604, 0x823C990C, 0x823C9BB4
+0x82F9B228 = { }  # stored at 0x823CFDC0
+0x83158878 = { }  # stored at 0x823DDEF8, 0x82511608
+0x831D9068 = { }  # stored at 0x823E4228
+0x831D96E0 = { }  # stored at 0x823E50EC
+0x831DA2A0 = { }  # stored at 0x823E4300, 0x823E43B0, 0x823E4480 (+1 more)
+0x831DA398 = { }  # stored at 0x823E4318, 0x823E43C8, 0x823E4498 (+1 more)
+0x83204500 = { }  # stored at 0x823E6C08
+0x8323B828 = { }  # built at 0x82D8E4B0 0x82DA75FC 0x83C3E21C
+0x832B1008 = { }  # built at 0x832B6CD8 0x832B6D24
+0x832B93C8 = { }  # stored at 0x824378B8
+0x832CCB70 = { }  # built at 0x832CD924
+0x83308AE0 = { }  # stored at 0x8243F588
+0x83309678 = { }  # built at 0x83312AB8
+0x833096A0 = { }  # built at 0x83312AAC
+0x83326DB0 = { }  # built at 0x8332B60C
+0x83387CF0 = { }  # built at 0x8338A160
+0x83387D08 = { }  # built at 0x8338A03C
+0x8338B228 = { }  # stored at 0x824517B0
+0x833DE5A0 = { }  # stored at 0x82457A24
+0x83417B58 = { }  # stored at 0x8245B0A0
+0x8346E010 = { }  # stored at 0x82461694
+0x83509908 = { }  # stored at 0x82485928, 0x82485BB0, 0x8248E428
+0x83509A58 = { }  # stored at 0x82485AEC, 0x82485D74, 0x8248E5EC
+0x83509A80 = { }  # stored at 0x82485AF0, 0x82485D78, 0x8248E5F0
+0x83509AA8 = { }  # stored at 0x82485AF4, 0x82485D7C, 0x8248E5F4
+0x83509AD0 = { }  # stored at 0x82485AF8, 0x82485D80, 0x8248E5F8
+0x83509EE8 = { }  # stored at 0x82485B2C, 0x82485DB4
+0x83509F08 = { }  # built at 0x83512E5C 0x8351331C
+0x83509F18 = { }  # built at 0x83512F84
+0x83509F28 = { }  # built at 0x8351377C
+0x83509F38 = { }  # built at 0x83513234
+0x83509F48 = { }  # built at 0x83513064
+0x83509F58 = { }  # built at 0x83512DBC
+0x83509F68 = { }  # built at 0x83513814
+0x83509F78 = { }  # built at 0x835135AC
+0x83509F88 = { }  # built at 0x83512E0C
+0x83509F98 = { }  # built at 0x83513284
+0x8357D8C8 = { }  # stored at 0x82497D18
+0x8357FDF0 = { }  # stored at 0x82497DE8, 0x82497F10, 0x824980B8 (+2 more)
+0x8357FDF8 = { }  # stored at 0x82497E14, 0x82497F3C, 0x824980E4 (+2 more)
+0x8357FE00 = { }  # stored at 0x82497DDC, 0x82497F04, 0x824980AC (+2 more)
+0x8357FE08 = { }  # stored at 0x82497E1C
+0x8357FE18 = { }  # stored at 0x82497DD8, 0x82497F00, 0x824980A8 (+2 more)
+0x8357FE20 = { }  # stored at 0x82497E10, 0x82497F38, 0x824980E0 (+2 more)
+0x8357FE28 = { }  # stored at 0x82497E38, 0x82497F60, 0x82498108
+0x8357FE80 = { }  # stored at 0x82497DD0, 0x82497EF8, 0x824980A0
+0x83584F10 = { }  # stored at 0x82498184
+0x83584F20 = { }  # stored at 0x82497E18, 0x82497F40, 0x824980E8 (+2 more)
+0x83584F28 = { }  # stored at 0x82497E04, 0x82497F2C, 0x824980D4 (+2 more)
+0x83584F30 = { }  # stored at 0x82497DF0, 0x82497F18, 0x824980C0 (+2 more)
+0x83584F38 = { }  # stored at 0x82498138, 0x82498200
+0x83584F40 = { }  # stored at 0x82497DE4, 0x82497F0C, 0x824980B4 (+2 more)
+0x83584F48 = { }  # stored at 0x824981A0
+0x835862B8 = { }  # stored at 0x8249824C
+0x835862C8 = { }  # stored at 0x82498168, 0x82498230
+0x835862D0 = { }  # stored at 0x82497DEC, 0x82497F14, 0x824980BC (+2 more)
+0x835862D8 = { }  # stored at 0x82497DE0, 0x82497F08, 0x824980B0 (+2 more)
+0x835862E0 = { }  # stored at 0x82498268
+0x83586A38 = { }  # stored at 0x82498324
+0x83587898 = { }  # stored at 0x824982BC
+0x835885D0 = { }  # stored at 0x8249837C
+0x8358B3D0 = { }  # stored at 0x82498544
+0x8358B688 = { }  # stored at 0x82498504
+0x835999E0 = { }  # stored at 0x8249C39C
+0x835999E8 = { }  # stored at 0x8249C3AC
+0x835E22F0 = { }  # stored at 0x824B9558
+0x835E7598 = { }  # stored at 0x824B98D4
+0x836038D8 = { }  # stored at 0x824CD800
+0x836082F0 = { }  # stored at 0x824CE9EC
+0x836102D8 = { }  # stored at 0x824CF158
+0x8363DBD8 = { }  # stored at 0x824C759C
+0x836767D0 = { }  # stored at 0x824D28E8
+0x83676C58 = { }  # stored at 0x824D2988
+0x83676F88 = { }  # stored at 0x824D33FC
+0x83677810 = { }  # stored at 0x824D274C, 0x824D2798
+0x83678938 = { }  # stored at 0x824D28CC
+0x83678958 = { }  # stored at 0x824D28A4
+0x83678D00 = { }  # stored at 0x824D29B8
+0x83678D20 = { }  # stored at 0x824D2990
+0x836790E8 = { }  # stored at 0x824D2C68
+0x836793F8 = { }  # stored at 0x824D2D3C
+0x83679488 = { }  # stored at 0x824D2D4C
+0x83679518 = { }  # stored at 0x824D2D5C
+0x8367FE68 = { }  # stored at 0x824D344C
+0x8367FE88 = { }  # stored at 0x824D3400
+0x83693C68 = { }  # stored at 0x824DED70
+0x83694848 = { }  # stored at 0x824E3F90
+0x83695718 = { }  # stored at 0x824DCED0
+0x836C4A48 = { }  # stored at 0x824E57F0
+0x836C4A88 = { }  # stored at 0x824E57DC
+0x836CB6C0 = { }  # stored at 0x824E6480
+0x836CF988 = { }  # stored at 0x824E6F38
+0x836CF9C8 = { }  # stored at 0x824E6F64
+0x836E2E80 = { }  # stored at 0x824ECB04, 0x824ECC0C, 0x824ECD3C (+14 more)
+0x836E2EA0 = { }  # stored at 0x824ECB08, 0x824ECC10, 0x824ECD40 (+14 more)
+0x836F36E0 = { }  # stored at 0x824F1F98
+0x836F3720 = { }  # stored at 0x824F1FA0
+0x837184E0 = { }  # stored at 0x824FBB2C
+0x837237B8 = { }  # stored at 0x824FCFCC
+0x8375ACB8 = { }  # stored at 0x82501E3C
+0x837EB610 = { }  # stored at 0x8250F9AC
+0x8385A730 = { }  # built at 0x8386E30C
+0x83A3A088 = { }  # stored at 0x825580FC
+0x83A4CBB0 = { }  # stored at 0x82559074
+0x83A4DE80 = { }  # stored at 0x82558FE8
+0x83A7BFC0 = { }  # stored at 0x8255D59C
+0x83A9BA18 = { }  # built at 0x83A892B0 0x83A8931C
+0x83AD14C0 = { }  # built at 0x83AEA714
+0x83B527A8 = { }  # stored at 0x82567380, 0x82567410
+0x83B527F8 = { }  # stored at 0x82567388
+0x83B8C920 = { }  # stored at 0x8256C5AC, 0x8256F944, 0x8256F9AC (+10 more)
+
+# street12-nx (2026-11-28): more of the same, absorbed by the generator into the function before them (the second PC
+# boot stopped at 0x8335BA98, built at 0x83317374 and called through ctr): the word before is a terminator and the
+# enclosing generated function has no label at the address (nothing in it jumps there or falls into it). Candidates
+# with a label (jump-table cases) and those inside 0x8272ACE8-0x8272B530 (the hand entry above) are left out.
+0x82729BC0 = { }  # stored at 0x82575A70
+0x82737C98 = { }  # stored at 0x82575B20
+0x82743E64 = { }  # stored at 0x82575DD0
+0x82761048 = { }  # stored at 0x82332FB4
+0x8335BA98 = { }  # built at 0x83317374
+# 0x834EC25C left out: declared, it cut the function before it, which branches across it (shared code, not a function):
+#   "Unresolved branch" / "conditional branch to unknown address" in the next codegen. Its evidence: stored at 0x82575F60
+# 0x83578798 left out: declared, it cut the function before it, which branches across it (shared code, not a function):
+#   "Unresolved branch" / "conditional branch to unknown address" in the next codegen. Its evidence: stored at 0x82576038
+0x83578910 = { }  # stored at 0x82576060
+0x83578C7C = { }  # stored at 0x82576078
+0x83578DBC = { }  # stored at 0x82576090
+0x8357949C = { }  # stored at 0x825760A8
+0x8357B2D0 = { }  # stored at 0x825760E8
+0x83595888 = { }  # stored at 0x825760F8, 0x82576100
+0x83598270 = { }  # stored at 0x82576118
+0x83A86318 = { }  # stored at 0x82576130
+0x83A88FA0 = { }  # stored at 0x82576158
+0x83A88FDC = { }  # stored at 0x82576148
+0x83A89A20 = { }  # stored at 0x82576188
+0x83A89B80 = { }  # stored at 0x825761A0
+0x83AA25DC = { }  # stored at 0x825761B8
+
+# Register-diet exclusions (tools/read_before_write.py + tools/non_argument_audit.py, op-60fps Step 3.1).
+# SEH funclets taking r12 and setting ctx.r31 (missed by auto-detect):
+0x8272B530 = { share_registers = true }
+0x8272B550 = { share_registers = true }
+# CR save helper, dead 1-insn chunk:
+0x83576BC0 = { share_registers = true }
+0x8357A604 = { share_registers = true }
+# Non-idiom RBW / shared-register reads:
+0x82B27AC8 = { share_registers = true }
+0x83119040 = { share_registers = true }
+0x8332B818 = { share_registers = true }
+0x8344B3F0 = { share_registers = true }
+0x83AADF00 = { share_registers = true }
+0x83AAFDD0 = { share_registers = true }
+0x83AB23B8 = { share_registers = true }
+0x83AB3EC0 = { share_registers = true }
+0x83AB5258 = { share_registers = true }
+0x83AC3A78 = { share_registers = true }
+0x83ACAC60 = { share_registers = true }
+0x83ACC9E8 = { share_registers = true }
+0x83AECB90 = { share_registers = true }
+0x83AF1190 = { share_registers = true }
+0x83AFCA00 = { share_registers = true }
+0x83AFCF58 = { share_registers = true }
+0x83B03098 = { share_registers = true }
+0x83B058A0 = { share_registers = true }
+0x83B15A50 = { share_registers = true }
+0x83B21158 = { share_registers = true }
+0x83B2C400 = { share_registers = true }
+0x83B2D528 = { share_registers = true }
+0x83B2F9C0 = { share_registers = true }
+0x83B30890 = { share_registers = true }
+0x83B30EC0 = { share_registers = true }
+0x83B3A710 = { share_registers = true }
+0x83B3AFE0 = { share_registers = true }
+0x83B3E318 = { share_registers = true }
+0x83B65A48 = { share_registers = true }
+0x83B88420 = { share_registers = true }
+0x83BACB18 = { share_registers = true }

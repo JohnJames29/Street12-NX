@@ -1,0 +1,20 @@
+# street12-nx (2026-11-28): FIFA Street (2012), title 4541097B, XDK 2.0.20764 - ReXGlue codegen configuration of the
+# entry module, default.xex (the launcher, fifalauncherzf.exe; image 0x82000000+0x1C0000). The game module and World
+# Tour's module have their own configs (config/fifadllzf_config.toml, config/footballcompeng_config.toml; the
+# manifest's [[modules]]). The project keeps the base's internal name "renut" (generated/renut_*.h, the renut /
+# renut_recomp targets, out/renut_image.bin) so the base's CMake, post-codegen passes and renderer glue work unchanged;
+# the NRO and the SD folder are street12-nx (docs/street12-ultimate-notes.md).
+
+includes = [
+"config/street12_codegen_keys.toml",
+"config/renut_funcs.toml",
+"config/renut_hooks.toml",
+"overrides.toml",
+]
+
+project_name = "renut"
+file_path = "assets/default.xex"
+out_directory_path = "generated"
+
+# Stack probe (_alloca_probe) takes frame size in r12 (tools/non_argument_audit.py).
+non_argument_as_local_keep = [0x8210AFB4]

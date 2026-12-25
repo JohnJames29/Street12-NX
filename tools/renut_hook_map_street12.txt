@@ -1,0 +1,120 @@
+# street12-nx (2026-11-28): Renut's hooks at FIFA Street's Direct3D (fifadllzf.xex.dll, XDK 2.0.20764), by hand: no
+# reference tree of another game at this XDK exists on this PC, so each function is found by what it does (the kernel
+# imports it calls, its callers and callees, the device fields it touches) and by the XDK's link order (FIFA keeps
+# Katamari's order inside each object file; Katamari's and Poker Smash's tables give the instruction counts, which agree
+# with FIFA's within a few). tools/street12_d3d_find.py is the explorer used.
+#
+# <Katamari address> <FIFA address or -> <hook>  | evidence
+# The 222 render- and sampler-state setters and getters are out/street12_state_hooks.json (state tables 0x83C75140 /
+# 0x83C75600, index order checked against the defaults).
+#
+# Device
+824D01C8 826FCF88 D3DDevice_AddRef                     | 10 insns: atomic increment of +60 (m_ReferenceCount), device object order
+824D0290 826FCC30 D3D_CBlocker_Check                   | 56 (53): CDevice::BlockOnFence's blocker loop (826FCB38 init, 826FCC30 check, 826FCB68 end)
+824D0368 826FCFB0 D3DDevice_Release                    | atomic decrement of +60, then Uninitialize 82716B28 and the free of device-4
+824D0430 826FD038 D3DDevice_AcquireThreadOwnership     | 16 (16): GetCurrentThreadId into +11016 (Katamari 10888, the +128 zone)
+824D0470 826FD078 D3DDevice_ReleaseThreadOwnership     | 4 (4): eieio; 0 into +11016
+824D0488 826FD088 D3DDevice_UnsetAll                   | 68 (68): SetRenderTarget / SetDepthStencilSurface / SetTexture ... with 0
+824D0598 826FD4B8 Direct3D_CreateDevice                | allocates 24704 (0x6080) bytes, 128 aligned (826FD2F0); type 2 sets flag 0x80 of +11068; BehaviorFlags at +24376
+824E6410 827031E8 D3DDevice_GetDeviceCaps              | 5 (5): memcpy
+824E89E8 8270F900 D3D_SynchronizeToPresentationInterval | (device, immediate); reads PresentInterval +13984; the game calls it through 8270FDB8 before Swap
+824DE218 82700420 D3DDevice_SetGammaRamp               | (device, flags, ramp): ramp at +15392, pending +24348/+24352, update flags +17100
+824DE2F8 82700350 D3DDevice_SetPWLGamma                | as above (52 / 49), InitializePresentationParameters calls both
+824ED278 82717CF0 D3D_XenonGpu_Initialize              | the register image's power-on values at the same public offsets as Renut's, the qword -1 at +12224
+824E11A0 82716330 D3D_InitializeApiState               | 154 (154): the state tables, SetTexture x26, 5 / 1 at +12544 / +12548, SetScreenExtentQueryMode(2)
+824E1408 82716CF0 D3D_InitializePresentationParameters | VdQueryVideoMode into +21936..+21948, auto surfaces +15212..+15220, params copy +13932
+824E1B50 82716B28 D3D_CDevice_Uninitialize             | VdShutdownEngines, VdSetGraphicsInterruptCallback; skips the hardware with flag 0x80 of +11068
+824E0298 82714AF0 D3D_CDevice_KickOff                  | 65 (63), 114 callers (every ring writer's overflow path); InKickOff +13584
+824E0110 82713A10 D3D_CDevice_KickOffSegment           | 105 (97): called by BeginRingBig and Swap; CommandBuffer +13904
+824E04B0 82714D28 D3D_CDevice_BeginRingBig             | 30 (26): (device, count): ring + 4*count against +52, KickOff, KickOffSegment
+8255A200 82EF3E18 D3D_CDevice_BeginRingManual          | 2 (2): lwz r3,48(r3); blr (an outlined copy in the game's code)
+824DF3F0 82713E50 D3D_RingBufferDeviceAllocate         | 132 (129), KickOff's allocator
+824E05E8 82714E70 D3DDevice_SetRingBufferParameters    | the VdInitializeRingBuffer caller (242 / 260)
+824E8E90 8270FDC0 D3DDevice_Swap                       | the only VdSwap caller; (device, front buffer, parameters) as the game calls it (8264A010)
+824DFC48 82713710 D3D_CDevice_BlockOnFence             | 51 (49): (device, fence, type, -, no_kick in r7); the blocker loop
+-        827137E0 D3DDevice_BlockOnFence               | (fence) on VdGlobalDevice's device (0x8230086C): calls 82713710 with type 6. Katamari: unbound
+824E03D0 82714C30 D3DDevice_IsFencePending             | (fence) on VdGlobalDevice's device; KickOff when it is the current fence
+824E0518 82714DA0 D3DDevice_BlockUntilIdle             | 30 (29): a fence packet, BlockOnFence(fence +11036, 4)
+824E0590 82714E18 D3DDevice_InsertCallback             | 21 (21): (device, type, callback, context) -> 827141A0
+# Draws
+824D9D08 8271C4B0 D3DDevice_DrawVertices               | (device, primitive, start, count), DRAW_INDX (0x2200)
+824DA0F0 8271C8C8 D3DDevice_DrawIndexedVertices        | (device, primitive, base, start, count)
+824D9758 8271BE88 D3DDevice_DrawVerticesUP             | 18 (23): BeginVertices, memcpy, ring = +13828
+824D92B8 8271B9C8 D3DDevice_BeginVertices              | (device, primitive, count, stride): stride/4 into +12880, ring end +13828
+-        8271BED0 D3DDevice_BeginIndexedVertices (raw) | (device, primitive, base, vertices, indices, index format, stride). Katamari: absent
+824F3248 8270EC50 D3DDevice_ClearF                     | 78 (73), BeginTiling calls it (flags 63, f1 Z)
+824F3370 8270ED88 D3DDevice_Clear                      | 47 (47): (device, count, rects, flags, color, Z f1, stencil r9); the game's frame end
+824F12B8 82713018 D3DDevice_Resolve                    | the public form (19 insns, 11 callers) over the body 82711EC0 (1109)
+824EFBC8 82710C68 D3DDevice_BeginTiling (raw)          | (flags, count, rects, clear color, Z f1, stencil r9): Katamari's full form; TileCount +13100
+824F0150 82710FD8 D3DDevice_EndTiling (raw)            | 302 (304): (flags, rects, dest, color, Z f1, stencil r9, parameters r10)
+824D4930 82708CB0 D3DDevice_SetVertexShader            | stores +13048 (Katamari 0x3190, +360)
+824D4630 82708AA8 D3DDevice_SetPixelShader             | stores +13044 (Katamari 0x318C, +360)
+# Resources
+824D23F8 82702D88 D3DDevice_CreateSurface              | InitializePresentationParameters' back and depth buffers
+824DB028 82706388 D3DResource_Destroy                  | Release's last reference
+824DB448 82705578 D3D_UnlockResource                   | the four Unlock functions call it
+824DB7B0 82705988 D3DVertexBuffer_Unlock               | 4 (4), signature lead
+824D0700 827011A0 D3DSurface_UnlockRect                | 6 (6), signature lead
+824DB210 827069C0 D3D_LockResource                     | the Lock functions call it (220 / 141); the first release's form (an unused 0 second argument): adapter
+824DB760 82706D30 D3DVertexBuffer_Lock                 | 20 (20) -> LockResource
+824DB870 82706D80 D3DIndexBuffer_Lock                  | 18 (18) -> LockResource
+824D1918 82702268 D3D_LockSurface                      | texture object order; (texture, array index, face, level, flags, outs): adapter
+824D19E0 82702340 D3D_Lock2DSurface                    | texture object order; (texture, array index, face, level, locked, rect, flags): adapter
+824D1A70 827023D0 D3D_Lock3DSurface                    | texture object order
+824D2148 82702AB0 D3DLineTexture_LockRect              | texture object order (7 / 6)
+824D25B8 82702F58 D3DSurface_LockRect                  | texture object order (9 / 8)
+824D2620 82702FE8 D3DVolume_LockBox                    | 7 (7), signature lead
+824DB550 827057E0 D3DResource_AddRef                   | 29 (29), 23 callers
+824DB5C8 82706630 D3DResource_Release                  | 32 (32), 71 callers -> Destroy
+824DAF98 827054E8 D3DResource_GetType                  | 35 (35), signature lead
+824D2520 82702EC0 D3DSurface_GetDesc                   | 38 (38)
+824D25D8 82702FA0 D3DVolume_GetDesc                    | 17 (17)
+824D1258 82701B80 D3D_Get2DSurfaceDesc                 | 64 (64)
+824D1358 82701C80 D3D_Get3DSurfaceDesc                 | 64 (64)
+824D0E90 827017B0 D3D_GetLevelLayout                   | 244 (241)
+824D1458 82701D80 D3D_GetSubresourceLayout             | 313 (303)
+824D2080 827029E8 D3DBaseTexture_GetLevelCount         | 4 (4), signature lead
+824D06E8 82701188 D3DArrayTexture_UnlockRect           | 5 (5), signature lead
+824DB8B8 82705A48 D3DConstantBuffer_Unlock             | 3 (3), signature lead
+824D2090 827029F8 D3DTexture_GetSurfaceLevel           | 46 (46)
+824D2160 82702AE8 D3DCubeTexture_GetCubeMapSurface     | 45 (46)
+824D2228 82702BA8 D3DVolumeTexture_GetVolumeLevel      | 43 (43)
+824DB698 827058C0 D3DDevice_CreateVertexBuffer         | 50 (50)
+824DB7C0 82705998 D3DDevice_CreateIndexBuffer          | 43 (43)
+824D22D8 82702C68 D3DDevice_CreateTexture              | 72 (72); InitializePresentationParameters' front buffer
+824D1B18 82702480 D3D_SetTextureHeader                 | 189 (196), texture object order
+824D09C8 827012D8 D3D_FindTextureSize                  | 224 (220)
+824D0820 826FA140 D3D_GetMaxMipLevels                  | 33 (33), beside BlockSizeOfGpuFormat
+824D0650 82701040 D3D_GetTextureDimensions             | 38 (38)
+824D0788 826FA0A8 D3D_BlockSizeOfGpuFormat             | 38 (38), signature lead, 11 callers
+824D08A8 827011B8 D3D_AlignTextureDimensions           | 72 (72)
+824D0D38 82701658 D3D_GetMipTailLevelOffsetCoords      | 86 (86)
+-        82705858 D3DResource_GetDevice                | 26: VdGlobalDevice's device into *r4. Katamari: unbound
+# Shaders
+824D6120 8270A788 D3DDevice_CreateVertexShader         | 60 (60): (pFunction), calls XGRegisterVertexShader 8270A690; the game's loader 826F6108
+824D6010 8270A5A0 D3DDevice_CreatePixelShader          | 60 (68): (pFunction), the same loader
+824D4C50 82709010 D3DDevice_CreateVertexDeclaration    | 32 (33): (elements): counts to D3DDECL_END, allocates 12n+56, 82708F20 fills (header 52, elements at +52 as N&B)
+824D4838 8270A690 XGRegisterVertexShader               | 62 (62): (shader, physical)
+# State
+824D2640 82703008 D3DDevice_SetTexture                 | 99 (94), 11 callers: (device, sampler, texture, fetch tag bit)
+824DDFE0 82700010 D3DDevice_SetStreamSource            | strides +12880 / +12240; (device, stream, buffer, offset, stride, PendingMask3 r8)
+824DE188 827001B8 D3DDevice_SetIndices                 | index buffer +12788 (Katamari 0x308C, +360)
+824D4B48 82708EC8 D3DDevice_SetVertexDeclaration       | 5 (5): +12216
+824DE730 827008A0 D3DDevice_SetViewport                | 32 (31)
+824DE4B8 82700638 D3D_SetViewport                      | 150 (153): viewport +13000
+824DDEE0 826FFEA0 D3DDevice_SetScissorRect             | 62 (63): rect +13028, ScissorTestEnable +12264
+824DE868 827009D0 D3DDevice_SetRenderTarget            | targets +12792; InitializePresentationParameters' back buffer
+824DEBD0 82700D60 D3DDevice_SetDepthStencilSurface     | 182 (182): +12808
+824D4CD8 82709090 D3DDevice_SetShaderGPRAllocation     | 58 (58): +11048
+824D3FE0 82708578 D3D_CleanupGprAllocationSetup        | 70 (69), called by SetShaderGPRAllocation
+824E67C8 82703298 D3DDevice_SetScreenExtentQueryMode   | 28 (28): +11044
+824DE3C0 82700540 D3D_ResetAllState                    | 61 (61)
+824D4470 827088B0 D3DDevice_SetVertexShaderConstantB   | 23 (23): the bool words at 0x2780
+824D44D0 82708910 D3DDevice_SetPixelShaderConstantB    | 23 (23): the bool words at 0x2790
+824EFA58 82710AF8 D3DDevice_SetPredication             | 128 (91): stores Predication +13060 and PredicationSet +13068
+824DB8C8 826FD8F0 D3D_SetSurfaceClip                   | 186 (184), 7 callers with the window scissor (+10436 / +10440)
+824DE7D0 82700940 D3D_SetSurfaceInfo                   | 36 (38): SurfaceInfo +10368, the full scissor 0x823177E0, tail call SetViewport(0x823177C8)
+824E9428 -        D3DDevice_Present                    | FIFA's game swaps without Present (8264A010: Clear, Resolve, Swap); none found
+824DA9C0 -        D3DDevice_DrawIndexedTessellatedVertices | none in FIFA's image (no counterpart in the draw object's order)
+824A3D40 -        D3DDevice_SetTexture_Inline          | FIFA's game-side wrappers call the hooked SetTexture
+-        82703DA0 D3DOcclusionQueryBatch_GetData (raw)  | the batch's lock and wait for the GPU's sample counts (0xFFFFFEED): records answered as the SDK's EVENT_WRITE_ZPD, then the game's own (street12-nx)

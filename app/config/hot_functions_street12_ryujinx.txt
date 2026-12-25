@@ -1,0 +1,44 @@
+# street12-nx (2026-11-28): FIFA Street's hottest guest functions in a Ryujinx run of the Switch build (out/emu_runs/ryu5_nobone:
+# five-a-side, the replay tool; tools/switch_hot_functions.py with app/out/switch/renut.map). Ryujinx is a proxy: the console's
+# profile decides (docs/street12-console-test.md). Every one is in fifadllzf.xex.dll, whose functions the machine copies do
+# not reach yet (they hook the executable's functions; a module needs them compiled into its own target).
+sub_833A1C90 # 1.5% 418 samples
+sub_82738530 # 1.4% 401 samples
+sub_8327DD30 # 1.0% 295 samples
+sub_8326C738 # 0.9% 247 samples
+sub_833A0D28 # 0.5% 147 samples
+sub_833C4E08 # 0.5% 131 samples
+sub_826D3628 # 0.4% 119 samples
+sub_83490B28 # 0.4% 113 samples
+sub_82737D50 # 0.3% 96 samples
+sub_8326BCD0 # 0.3% 93 samples
+sub_833C97D8 # 0.3% 84 samples
+sub_82B87FD0 # 0.2% 70 samples
+sub_8326FAC0 # 0.2% 66 samples
+sub_82733970 # 0.2% 58 samples
+sub_82AA7170 # 0.2% 54 samples
+sub_826D2468 # 0.2% 51 samples
+sub_82A63EE8 # 0.2% 49 samples
+sub_82733180 # 0.2% 45 samples
+sub_82A65D08 # 0.2% 44 samples
+sub_82D67208 # 0.2% 43 samples
+sub_8339F440 # 0.2% 43 samples
+sub_83265EA0 # 0.1% 40 samples
+sub_8326B750 # 0.1% 38 samples
+sub_8326ED98 # 0.1% 36 samples
+sub_8339F610 # 0.1% 35 samples
+sub_82680A00 # 0.1% 31 samples
+sub_826AF3D8 # 0.1% 30 samples
+sub_82D67618 # 0.1% 30 samples
+sub_833A1C90 # 9.6% 418 samples
+sub_8327DD30 # 6.8% 295 samples
+sub_8326C738 # 5.7% 247 samples
+sub_833A0D28 # 3.4% 147 samples
+sub_8326BCD0 # 2.1% 93 samples
+sub_82738530 # 1.9% 83 samples
+sub_8326FAC0 # 1.5% 66 samples
+sub_833C97D8 # 1.3% 56 samples
+sub_826D2468 # 1.2% 51 samples
+sub_8339F440 # 1.0% 43 samples
+sub_82D67208 # 1.0% 42 samples
+sub_83265EA0 # 0.9% 40 samples

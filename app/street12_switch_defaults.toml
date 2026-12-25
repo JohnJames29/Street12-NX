@@ -1,0 +1,300 @@
+# FIFA Street (2012) for the Switch (street12-nx): the fixed settings, compiled into the NRO (app/CMakeLists.txt,
+# src/renut_app.h BuiltInConfig) and applied before the SD card's street12-nx.toml, which holds the player's options
+# (app/street12_switch.toml). street12-nx (2026-11-28): taken from the base's Katamari file (its release settings: no log,
+# no profilers, no diagnostics; rex_crash.log and rex_stderr.log stay) without Katamari's own lines: its 4x MSAA
+# (msaa_level stays the base's 1 until FIFA's own count is decided), its forwarder program ID and its hand natives.
+gpu_plugin = ""
+masseffect_renderer_native = false
+gpu_allow_invalid_fetch_constants = true
+readback_memexport = false
+readback_memexport_fast = false
+disable_msaa = false
+banjo_shader_misses = ""
+log_level = "off"
+log_file_writer = false
+switch_software_keyboard = true
+banjo_show_profiler = false
+banjo_show_fps = false
+banjo_stall_watch_seconds = 0
+switch_profile_stacks = false
+banjo_cpu_profiler = false
+banjo_cpu_enhancements = true
+banjo_noncpu_enhancements = true
+banjo_wait_blocking_ring = true
+banjo_mesa_disk_cache_off = true
+masseffect_native_pipelines_prewarm = true
+banjo_prewarm_threads = 1
+masseffect_nvk_cache_per_stage = true
+banjo_no_draw_pairing = true
+banjo_ring_edram_memo = true
+banjo_ring_constants_dedupe = true
+banjo_note_shader_fast = true
+banjo_ring_target_memo = true
+banjo_ring_wait_vblank = true
+banjo_ring_vertex_containment = true
+banjo_ring_vertex_persistent = true
+banjo_ring_vertex_persistent_mb = 64
+banjo_ring_vertex_persistent_submitted = true
+banjo_ring_index_epoch = true
+banjo_direct_state = false
+masseffect_native_flat_identity = true
+masseffect_native_fast_pair = true
+masseffect_native_raw_microcode = true
+masseffect_native_pm4_fast = true
+masseffect_native_compare_fast = true
+masseffect_native_fast_copy = true
+masseffect_native_fast_copy_verify = 256
+masseffect_native_fingerprint_mode = 2
+banjo_ring_pmull_fingerprint = true
+masseffect_native_dedupe_max_fingerprint = 16384
+masseffect_native_indices_cache = true
+masseffect_native_upload_memory = 1
+masseffect_native_verify_n = 2048
+masseffect_notify_no_lock = true
+masseffect_native_deferred_recording = true
+masseffect_deferred_native_fast = true
+masseffect_deferred_native_update = true
+banjo_deferred_core = 0
+masseffect_native_diag_reuse = false
+masseffect_gpu_marks_categories = true
+banjo_vertices_base_zero_r0 = true
+banjo_ring_bound_plan_memo = true
+banjo_ring_estimator_reason = true
+banjo_gpu_resolve_draw = true
+banjo_gpu_edram4_clear_color0 = true
+banjo_gpu_push_once = true
+banjo_gpu_pass_narrow_end = true
+banjo_gpu_boost = true
+banjo_gpu_blend_skip = true
+banjo_gpu_structured_cf = true
+banjo_gpu_texcoords_unswapped = true
+banjo_gpu_no_texture_signs = true
+banjo_gpu_identity_remap = true
+banjo_gpu_index_base_held = true
+banjo_gpu_early_alpha = true
+banjo_cpu_guest_cas_no_barrier = true
+kernel_critsec_pcr_owner = true
+thread_signal_skip_idle = true
+banjo_native_partial_resolve_inside = true
+banjo_gpu_nvk_draw_contract = true
+banjo_native_resolved_retire_idle = true
+banjo_native_resolved_idle_frames = 3600
+banjo_native_resolved_budget_mb = 128
+banjo_native_tfetch_filters = true
+banjo_gpu_proof_tess_leftover = true
+banjo_gpu_proof_triangle = true
+banjo_gpu_edram4_color_consumer = true
+banjo_gpu_edram4_alias_by_shape = true
+banjo_gpu_edram4_copy_batch = true
+banjo_gpu_tiles_once = true
+banjo_native_mip_range = true
+banjo_native_stacked_baseless = true
+banjo_ring_shader_load_memo = true
+banjo_ring_vertex_epoch = true
+banjo_ring_constants_adaptive = true
+banjo_gpu_zcull_greater = false
+banjo_ring_identity_once = true
+banjo_ring_sampler_fast = true
+banjo_ring_vertex_proven_first = true
+banjo_gpu_dead_raster = true
+banjo_gpu_rect_split = true
+banjo_gpu_proof_depth_only = true
+banjo_gpu_edram4_split_tiles = true
+banjo_cpu_native_sub_82376878 = true
+banjo_cpu_native_sub_823769E8 = true
+banjo_cpu_native_sub_82B6B258 = true
+banjo_cpu_native_sub_82373F70 = true
+banjo_cpu_native_sub_821F9BB8 = true
+banjo_cpu_native_sub_822DA610 = true
+banjo_cpu_native_sub_82377E88 = true
+banjo_cpu_native_sub_823828A8 = true
+banjo_cpu_native_sub_82376450 = true
+banjo_cpu_native_sub_8222A1D0 = true
+banjo_cpu_native_sub_82378BC0 = true
+banjo_cpu_native_sub_82229110 = true
+banjo_cpu_native_sub_82382780 = true
+banjo_cpu_native_xaudio_src_m03 = true
+banjo_cpu_native_sub_82A02D00 = true
+banjo_cpu_native_sub_822216C8 = true
+banjo_cpu_native_sub_82376768 = true
+banjo_cpu_native_sub_82229C90 = true
+banjo_renut_textures_reserve_mb = 384
+banjo_renut_stream_cache_mb = 128
+banjo_cpu_native_bulk = true
+banjo_hot_guard_calls = 0
+banjo_hot_guard_period = 0
+banjo_hand_memcpy = true
+banjo_hand_memset = true
+banjo_hand_constants = true
+banjo_hand_state_flush = true
+banjo_cpu_native_memcpy = true
+banjo_cpu_native_memset = true
+banjo_cpu_native_constants_vs = true
+banjo_cpu_native_constants_ps = true
+banjo_cpu_native_flush_constants = true
+banjo_cpu_native_flush_registers = true
+banjo_native_textures_reserve_mb = 192
+banjo_d3d_native_draw_indexed = true
+banjo_d3d_native_draw_vertices = true
+banjo_d3d_api_clear = true
+banjo_d3d_api_resolve = true
+banjo_gpu_skip_dead_draws = true
+banjo_ring_vertex_lock_rule = false
+banjo_renderer = "renut"
+renut_gpu_backend = "deko3d"
+renut_post_process_precision = "Game"
+banjo_renut_blend_skip = false
+banjo_renut_alpha_to_mask_test = true
+banjo_renut_depth_words_stencil = true
+banjo_renut_half_pixel_offset = true
+banjo_renut_point_minmax_radius = false
+banjo_deko3d_draw_resolves = true
+# street12-nx (2026-12-05): a texture made a render target waits for its earlier readers again. With the tracked
+# wait (A/B 133) the wait was skipped after a resolve drew from the target, so the next write raced it: The Dome's
+# crowd drew dark on the console (2 of 2 runs; right with this off, as on PC). 30 fps, render thread unchanged.
+sasrt_gpu_target_wait_tracked = false
+banjo_gpu_depth_words_view = true
+banjo_deko3d_depth_compression = true
+banjo_deko3d_zcull = true
+banjo_deko3d_alpha_spec = true
+banjo_deko3d_tess_spec = true
+banjo_deko3d_vs_outputs = true
+banjo_deko3d_uam_prmt = true
+banjo_deko3d_uam_gvn = true
+banjo_deko3d_uam_uniform_branches = true
+banjo_deko3d_early_hoist = true
+banjo_renut_resolve_skip = true
+banjo_renut_depth_words_lazy = true
+banjo_deko3d_barrier_merge = true
+banjo_deko3d_barrier_lean = true
+banjo_deko3d_depth_handover = true
+banjo_deko3d_depth24 = true
+banjo_deko3d_push_constants = true
+banjo_deko3d_ring_cleaner = true
+banjo_deko3d_kick_submit = false
+banjo_late_input = false
+banjo_deko3d_latency_trim = false
+banjo_display_sync = true
+banjo_display_phase_auto = true
+banjo_display_phase_max_us = 12000
+# street12-nx (2026-12-24): the time a late frame took is made up for by the next ones (renut_engine/frame_debt.h).
+street12_frame_debt_ms = 16
+renut_limiter_spin_hint = true
+banjo_deko3d_txq_constants = true
+banjo_deko3d_early_z = true
+banjo_deko3d_gpr32 = false
+banjo_deko3d_light_branch = false
+banjo_deko3d_skin_once = false
+banjo_deko3d_eager_kicks = false
+banjo_renut_smaa = false
+banjo_renut_fur_shells_percent = 75
+banjo_renut_portrait_fur_shells_percent = 50
+banjo_renut_portrait_msaa_samples = 2
+banjo_renut_render_height_handheld = 720
+banjo_renut_render_height_docked = 1080
+banjo_renut_display_height_docked = 1080
+banjo_renut_upscale_filter = 0
+banjo_renut_host_mips = false
+banjo_deko3d_async_variants = true
+banjo_renut_stall_present = false
+banjo_renut_device_swizzle = true
+banjo_renut_fur_shells = 1
+banjo_renut_portrait_fur_shells = 1
+banjo_deko3d_uam_wide_rows = true
+banjo_renut_game_gamma = false
+banjo_renut_store_cards = true
+banjo_renut_cpu_memos = true
+banjo_renut_pipeline_memo = true
+renut_gpu_profile = 0.0
+banjo_renut_diag_resolve_trace = false
+banjo_renut_diag_gpu_shaders = false
+target_refreshRate = -1
+banjo_renut_dynamic_resolution = false
+banjo_renut_dynamic_resolution_handheld = false
+banjo_renut_dynamic_resolution_docked = false
+banjo_renut_dynamic_handheld_low = 540
+banjo_renut_dynamic_handheld_high = 720
+banjo_renut_dynamic_docked_low = 720
+banjo_renut_dynamic_docked_high = 1080
+banjo_renut_dynamic_steps = 4
+banjo_renut_dynamic_gpu_ms = 34.5
+banjo_renut_dynamic_up_s = 1.0
+banjo_system_core = 2
+banjo_system_core_compiles = false
+banjo_system_core_uam = false  # port 254: compiles on core 2 (the user, 2026-11-22)
+banjo_system_core_xma = false
+banjo_system_core_mixer_priority = 45
+# street12-nx (OLED 091d6509): elevate only the guest thread that kicks XMA contexts (Job Manager F80000D8) to 0x32
+# (above 0x3B RenderThread/Main XThread, below 0x2E renut stage / 0x2D EAAudioCore Dac) without pinning it to Core 3.
+audio_xma_kick_thread_priority = 50
+banjo_renut_host_packets = false
+banjo_renut_literals_resident = true
+banjo_renut_replay_lookahead = false
+banjo_renut_texture_slot_skip = false
+banjo_renut_replay_record_prefetch = false
+banjo_renut_shadow_sort = false
+banjo_renut_clear_repeat = true
+banjo_deko3d_provisional_count = true
+banjo_renut_diag_terrain = false
+renut_shadow_resolution = "Resolution"
+renut_ambient_occlusion = "Half"
+# v0.91.0: XMA frame cache fail-soft (Port 421) + ACLE CRC32C key (Port 556).
+# OLED 091d6509: 24 MB cache saturated (12,793 nodes, 18-51 evictions/10s, XMA Decoder 8.6% CPU); raise to 64 MB.
+banjo_xma_frame_cache = true
+banjo_xma_frame_cache_mb = 64
+audio_xma_kick_without_lock = true
+audio_xma_kick_wake_idle_only = true
+
+# street12-nx (2026-11-28): the original Street12-NX's SDK (nx-mod/rexglue-sdk-nx 678f3ff, src/system/xfile.cpp
+# ReadScatter) read an NtReadFileScatter request at byte offset 0 from offset 0, which is this base key's behaviour (port
+# 143, from the same SDK through tw2de_nx); FIFA's archive reads use NtReadFileScatter. Exact; the last release's behaviour.
+kernel_scatter_read_offset_zero = true
+# v0.91.0: cache small .big rereads (>= 1 KB) within a 128 MB exact-range cap to eliminate SD stutter spikes.
+masseffect_io_ranges_min_kb = 1
+masseffect_io_ranges_mb = 128
+# v0.91.0 Batch A kernel/threading fast paths (Ports 401/402/403/422/455/456/459).
+kernel_handle_lookup_striped = true
+kernel_critsec_direct_futex = true
+thread_mutant_acquire_fast = true
+kernel_spinlock_raw_direct = true
+# street12-nx (2026-11-30, console session 2): FIFA's audio engine thread (EAAudioCore Dac, 1-2 % of a core) above the game
+# threads (0x3B), below the audio output and the Audio Worker (0x2A / 0x2B), as the XAudio mixers on the system core; on
+# core 3 in four-core launches (a mask outside the process's cores is ignored). At 0x3B with the game threads saturating
+# cores 0-2 it delivered its frames late: 100-470 a 10 s window not ready for the mixer in the user's handheld runs.
+switch_thread_priorities = "EAAudioCore Dac=0x2D,MoviePlayer2 Decode Thread=0x32,RenderThread=0x33,Main XThread=0x35"
+# To try on a console, for the player's toml: in the big arenas Main and RenderThread are ready without a core 15-18 % of the time.
+# switch_thread_cores = "EAAudioCore Dac=0x8,Main XThread=0x1,rnbg ring cleaner=0x8,XMA Decoder=0xA@3" with
+# audio_xma_kick_thread_cores = 6. Not on: a scheduling model gave +1 fps, Ryujinx (3 cores) measured 2-3 fps less (2026-12-24).
+switch_thread_cores = "EAAudioCore Dac=0x8"
+ssasr_thread_tables_reparse = true  # the two keys above apply even to threads named before the config was read
+# Operation 60 FPS: target 60 fps in both handheld (720p) and docked (1080p) at full 1.00x gameplay speed.
+frame_cap = "60"
+# street12-nx (2026-12-05, the user: "standard Nintendo Switch controls for menu navigation (A to confirm, B to go back),
+# but preserve the original FIFA Street Classic control layout during gameplay"): street12_glyphs.cpp. The live match
+# (one of the HUD's player name plate textures bound in the last 8 frames: the PC census of 2026-12-05, bound twice a
+# frame in play, never in menus or the pause menu; plus c14dad253414145a, the P1 overhead indicator triangle bound
+# in Practice Arena where name plates are absent) maps the buttons by position, everything else by letter; the A/B/X/Y
+# prompt glyphs follow (in the match each shows its partner). replace_textures hashes the textures once (the markers and
+# glyphs are found by content); no pack is needed for the swap.
+replace_textures = true
+street12_context_controls = true
+street12_play_markers = "cac4560ad398d40e,5e5236e4d05819b5,fc5202a6ab7a5b48,c14dad253414145a"
+# v0.91.0: green settings & achievements overlay via + / - (replacing L+R+directional shortcuts).
+input_menu_combo = "PLUS+MINUS"
+menu_color = "Green"
+# Upstream Ports 694/695/699 default off/0 for other games; Street12-NX enables them explicitly.
+input_switch_pairing_plan = true
+input_switch_latch_presses = true
+input_stick_outer_ring_pct = 88
+sasrt_target_block_cache_mb = 320
+street12_target_preload_mb = 320
+# Phase C3C: trim zero-act / overhead defaults verified on Street12-NX (0 unmarked tag hits across emulator & console logs;
+# 0 renut_edram_stencil / sasrt_gpu_skip_cull_both / skin_once acts in live gameplay).
+switch_perf_count_calls = false
+renut_edram_stencil = false
+sasrt_gpu_skip_cull_both = false
+banjo_renut_tags_check = 256
+# OLED f383e8e7: Port 626 nier_resolve_level_readback (for NieR's auto-exposure) ran 86,016 GPU->CPU readbacks
+# (68.1% of renut render during WT_Intro.vp6, 6.7% in Match 1) and split render passes twice/frame. FIFA Street
+# handles all real CPU-read resolves via street12_resolve_writeback; verified visually identical on PC/Ryujinx.
+nier_resolve_level_readback = false

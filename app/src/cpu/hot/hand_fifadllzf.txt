@@ -1,0 +1,15 @@
+# street12-nx (op-60fps Step 3.2): hand-written CRT natives inside fifadllzf.xex.dll (banjo_hand_natives.h).
+82738530 id=82C111C0 exact=r3  # XDK CRT memcpy (163 samples in S2c)
+82737D50 id=82C116F0 exact=r3  # XDK CRT memset (25 samples in S2c)
+827389B8 exact=r4,r5,r6,r7,r8,r9,r10  # XDK CRT small forward memcpy
+82738F80 exact=r3  # XDK CRT memmove
+82A8F110 id=82759C98  # 4x4 float matrix copy (16 lfs/stfs pairs)
+8326C8C8  # EA audio DSP gain ramp + constant mul (11.1% of JM#1 on OLED)
+83272600  # EA audio DSP Direct Form I biquad IIR filter (9.7% of JM#1 on OLED)
+# street12-nx (OLED 768127a7): street12_hand_natives.h
+82AA60E8 exact=r3  # skeleton blend (13 % of RenderThread)
+8327DD30  # compressor / limiter (23 % of the mixer)
+8326E0A0  # convolution, complex multiply and add (8 %)
+832734D0  # mix with a gain ramp (7 %)
+83273378  # mix with one gain
+83272C30  # linear resampler (3 %)

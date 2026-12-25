@@ -98,6 +98,21 @@ For more detail, edit `/switch/street12-nx/street12-nx.toml`:
 
 The two heavier settings can lower performance. Use them for one session, then set them back.
 
+## 💻 Source Code
+
+This branch holds the complete source code of Street12-NX v1.0.0. No original game files, and no code generated from them, are included, so building it needs your own copy of the game.
+
+| Folder | Contents |
+|---|---|
+| [`app/`](app) | Game-specific code, the renderer, and the CMake project |
+| [`sdk/`](sdk) | ReXGlue SDK with the Nintendo Switch layer |
+| [`natives/`](natives) | Reference collection of hand-written native functions |
+| [`tools/`](tools) | Code generation, build, shader, and test tools |
+| [`dist/`](dist) | Settings and replacement textures |
+| [`docs/`](docs) | Documentation, including [how to build](docs/building.md) and the [v1.0.0 notes](docs/street12-v100-notes.md) |
+
+The project is built on the reNut Ultimate Base, whose original README is in [README-BASE.md](README-BASE.md). The web installer's source code is in the [`gh-pages`](https://github.com/JohnJames29/Street12-NX/tree/gh-pages) branch.
+
 ## 🛠️ Development Status
 
 **Current Version: v1.0.0**

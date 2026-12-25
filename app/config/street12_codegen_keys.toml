@@ -1,0 +1,33 @@
+# street12-nx (2026-11-28): the code generation keys every FIFA Street module takes (default.xex, fifadllzf.xex.dll,
+# FootballCompEngzf.xex.dll; each module's config includes this file).
+#
+# The base's keys that need no per-game audit (they change how the C++ is written, not what the guest sees; banjo-nx's
+# renut_config.toml has the reasoning and the console measurements for each):
+cr_as_local = true
+ctr_as_local = true
+xer_as_local = true
+reserved_as_local = true
+skip_msr = true
+dform_disp_split = true
+fctiwz_inline = true
+fcti_inline = true
+dcbt_prefetch = true
+rotate_word_shifts = true
+fp_compares_modeless = true
+fp_mode_lookahead = true
+fp_mode_lookahead_past_branch = true
+fp_copy_pairs = true
+fp_copy_forwarding = true
+div_inline = true
+fp_moves_modeless = true
+#
+# Register-diet keys audited across default, fifadllzf, and footballcompeng (Step 3, op-60fps).
+non_volatile_as_local = true
+elide_lr_stores = true
+non_argument_as_local = true
+#
+# street12-nx (2026-11-28): the original Street12-NX's generator (nx-mod/rexglue-sdk-nx 678f3ff,
+# src/codegen/builders/vector.cpp) always wrote vupkd3d128's exact forms (the most negative field a quiet NaN,
+# NORMPACKED64 from the right doubleword): this base key (port 144, from the same SDK through tw2de_nx). Exact; the
+# last release's results.
+vupkd3d_exact = true

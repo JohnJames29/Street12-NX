@@ -1,0 +1,11 @@
+# street12-nx (2026-11-28): FIFA Street (2012) fifadllzf.xex.dll, the game module (its own Direct3D at XDK 2.0.20764,
+# image 0x82300000+0x1BC0000, code from 0x82610000). Function boundaries: .pdata and the base's analysis, with the FIFA Street Android port's hand-written entries.
+includes = [
+"street12_codegen_keys.toml",
+"fifadllzf_funcs.toml",
+]
+
+project_name = "renut"
+
+# Stack probe (_alloca_probe, r12), MSVC SEH trampoline (r12), + 3 vector functions flagged by tools/non_argument_audit.py.
+non_argument_as_local_keep = [0x82738E24, 0x82B36718, 0x8357A420, 0x8373C7A8, 0x8382B4F0]

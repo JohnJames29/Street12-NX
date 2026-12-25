@@ -1,0 +1,5 @@
+# street12-nx (2026-11-28): FIFA Street's list, empty until this game's profiles (rebase step 7); the base's Katamari entries removed. The format notes below are the base's.
+# katamari-nx: the localized native copies (tools/localize_native.py --list; banjo-nx's method, docs/enhancements.md
+# "Localized copies"). Written 2026-10-30 from the PC sampling profile of title, menus, intro and first gameplay
+# (out/pc_runs/renut4/pc_profile.log, all seven 60-s windows; shares are of every busy sample of every thread).
+# A line is "<address> [options] <what>". The first five carry the hand-written natives (hand.txt): their hooks.

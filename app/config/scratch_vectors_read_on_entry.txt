@@ -1,0 +1,13 @@
+# street12-nx (2026-11-28): scratch vector registers a pointer-reached function reads on entry (base port 224's list): each stays
+# live at every indirect call, so the machine copies hand it over. tools/cc_entry_census.py on fifadllzf.xex.dll names
+# one function, sub_83BACB18 (stored at 0x825FEA08 and 0x83D5383C / 0x83D5384C / 0x83D5388C, a large vector routine
+# after __savegprlr and the XDK's VMX save helper): on some path it reads v32-v40 before writing them.
+v32  # sub_83BACB18
+v33  # sub_83BACB18
+v34  # sub_83BACB18
+v35  # sub_83BACB18
+v36  # sub_83BACB18
+v37  # sub_83BACB18
+v38  # sub_83BACB18
+v39  # sub_83BACB18
+v40  # sub_83BACB18
